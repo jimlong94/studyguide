@@ -1,0 +1,132 @@
+[
+  {
+    "group": "The exam and the Texas license",
+    "items": [
+      {
+        "label": "IC&RC ADC Candidate Guide (2022 job analysis)",
+        "url": "https://internationalcredentialing.org/wp-content/uploads/2025/07/ADC-Candidate-Guide-2022.pdf",
+        "note": "Domains, weights, 150 items, 3 hours, scaled score 500, and sample items. This app follows that blueprint."
+      },
+      {
+        "label": "IC&RC prep and study materials",
+        "url": "https://internationalcredentialing.org/prep-and-study-materials/",
+        "note": "Where IC&RC posts candidate guides. Check the guide that matches the exam you will actually take."
+      },
+      {
+        "label": "Texas HHSC Licensed Chemical Dependency Counselor program",
+        "url": "https://www.hhs.texas.gov/business/licensing-credentialing-regulation/professional-licensing-certification-compliance/licensed-chemical-dependency-counselor-program",
+        "note": "Scope of practice, how the license works, and the pointer to 26 TAC Chapter 562."
+      },
+      {
+        "label": "26 TAC Chapter 562, LCDC rules",
+        "url": "https://www.law.cornell.edu/regulations/texas/title-26/part-1/chapter-562",
+        "note": "Current Texas rules. They moved here from 25 TAC Chapter 140, Subchapter I, on January 31, 2025."
+      },
+      {
+        "label": "Rule-transfer crosswalk (25 TAC 140 to 26 TAC 562)",
+        "url": "https://www.sos.texas.gov/sites/default/files/rule-transfer/transfer-d5a6f8bd/transfers/202406368-1.pdf",
+        "note": "Old section numbers beside the new ones, if a handbook still cites 25 TAC 140."
+      },
+      {
+        "label": "Texas Occupations Code Chapter 504",
+        "url": "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.504.htm",
+        "note": "The statute that authorizes LCDC licensure."
+      },
+      {
+        "label": "TCBAP testing registration",
+        "url": "https://www.tcbap.org/page/A10",
+        "note": "LCDC candidates use the LCDC form, not the ADC form. Confirm the current fee, ID rules, and scheduling window."
+      }
+    ]
+  },
+  {
+    "group": "TAP 21 and free SAMHSA publications",
+    "items": [
+      {
+        "label": "TAP 21: Addiction Counseling Competencies",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf",
+        "note": "Jim's main book. Four foundations, eight practice dimensions, and the knowledge, skills, and attitudes for each. Public domain."
+      },
+      {
+        "label": "TIP 35: Enhancing Motivation for Change",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571071/",
+        "note": "Stages of change and motivational work, in a free SAMHSA treatment improvement protocol."
+      },
+      {
+        "label": "TIP 39: Substance Use Disorder Treatment and Family Therapy",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571081/",
+        "note": "Family patterns, when family work fits, and when it does not."
+      },
+      {
+        "label": "TIP 41: Substance Abuse Treatment: Group Therapy",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK64223/",
+        "note": "Group types, leadership, and difficult group moments."
+      },
+      {
+        "label": "TIP 42: Substance Use Disorder Treatment for People With Co-Occurring Disorders",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571024/",
+        "note": "Integrated care and how substance use and mental health conditions show up together."
+      },
+      {
+        "label": "TIP 57: Trauma-Informed Care in Behavioral Health Services",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK207201/",
+        "note": "Safety, trust, choice, collaboration, and empowerment. Also vicarious trauma."
+      },
+      {
+        "label": "TIP 59: Improving Cultural Competence",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK248428/",
+        "note": "Culture as part of every counseling task, not a separate lecture."
+      },
+      {
+        "label": "TIP 63: Medications for Opioid Use Disorder",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535270/",
+        "note": "Methadone, buprenorphine, and naltrexone. Counselors do not prescribe. They do need to know what the medicines do."
+      },
+      {
+        "label": "SAMHSA SBIRT",
+        "url": "https://www.samhsa.gov/sbirt",
+        "note": "Screening, brief intervention, and referral to treatment."
+      }
+    ]
+  },
+  {
+    "group": "Clinical references that are free to read",
+    "items": [
+      {
+        "label": "NIDA drug facts",
+        "url": "https://nida.nih.gov/research-topics/publications/drugfacts",
+        "note": "Plain-language pages on drug classes, effects, and overdose."
+      },
+      {
+        "label": "NIAAA: alcohol's effects on health",
+        "url": "https://www.niaaa.nih.gov/alcohols-effects-health",
+        "note": "Alcohol, the brain, withdrawal risk, and health consequences."
+      },
+      {
+        "label": "About the ASAM Criteria",
+        "url": "https://www.asam.org/asam-criteria/about-the-asam-criteria",
+        "note": "Public overview of levels of care. The full criteria manual is a paid book. The candidate guide cites the 2013 edition."
+      },
+      {
+        "label": "DSM-5-TR (American Psychiatric Association)",
+        "url": "https://www.psychiatry.org/psychiatrists/practice/dsm",
+        "note": "The criteria manual is copyrighted. Use a library copy. This app paraphrases the substance use disorder framework and does not reproduce the criteria text."
+      },
+      {
+        "label": "NAADAC/NCC AP Code of Ethics",
+        "url": "https://www.naadac.org/code-of-ethics",
+        "note": "National addiction counseling ethics. The current code took effect June 1, 2025. Texas licensure rules still apply on top of it."
+      },
+      {
+        "label": "42 CFR Part 2, current eCFR",
+        "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2",
+        "note": "Federal confidentiality rules for substance use disorder records."
+      },
+      {
+        "label": "HHS fact sheet on the 2024 Part 2 final rule",
+        "url": "https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html",
+        "note": "What changed: one consent for treatment, payment, and operations, redisclosure limits, and counseling notes."
+      }
+    ]
+  }
+]
