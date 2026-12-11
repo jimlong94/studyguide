@@ -1,0 +1,788 @@
+[
+  {
+    "id": "01",
+    "order": 1,
+    "domain": "0",
+    "minutes": 16,
+    "title": "How the Texas LCDC exam works",
+    "summary": "What the ADC exam looks like, how Texas eligibility works, and how scores are reported.",
+    "remember": [
+      "The Texas LCDC exam is the IC&RC Alcohol and Drug Counselor exam: 150 items, 3 hours, 125 scored.",
+      "Passing is a scaled score of 500 on a scale from 200 to 800. This app cannot copy that scale.",
+      "Domain weights are 25%, 20%, 30%, and 25%. Do not average the four domain percents on a score report.",
+      "There is no penalty for a wrong answer. Leave nothing blank.",
+      "Texas allows four attempts, all within five years of registration. IC&RC also requires at least 90 days between attempts.",
+      "Use the LCDC registration form at TCBAP, not the ADC form, if you want the Texas license."
+    ],
+    "sources": [
+      {
+        "label": "IC&RC ADC Candidate Guide",
+        "url": "https://internationalcredentialing.org/wp-content/uploads/2025/07/ADC-Candidate-Guide-2022.pdf"
+      },
+      {
+        "label": "26 TAC §562.13, LCDC licensure examination",
+        "url": "https://www.law.cornell.edu/regulations/texas/26-Tex-Admin-Code-SS-562-13"
+      },
+      {
+        "label": "TCBAP testing registration",
+        "url": "https://www.tcbap.org/page/A10"
+      },
+      {
+        "label": "HHSC LCDC program",
+        "url": "https://www.hhs.texas.gov/business/licensing-credentialing-regulation/professional-licensing-certification-compliance/licensed-chemical-dependency-counselor-program"
+      }
+    ],
+    "body": "You are preparing for the license exam Texas uses for the Licensed Chemical Dependency Counselor. Texas does not write a separate clinical test. The exam is the IC&RC Alcohol and Drug Counselor (ADC) exam. The Texas Certification Board of Addiction Professionals (TCBAP) pre-registers candidates. Prometric, through ISO-Quality Testing, delivers the computer exam.\n\n## Who can sit for it\n\nState rule 26 TAC §562.13 says an applicant must be registered as a counselor intern, must submit an acceptable case study to the test administrator, and must pay the examination fee. That written case study is an eligibility packet. It is not a section of the computer exam.\n\nTCBAP tells LCDC candidates to use the LCDC registration form and to upload a current intern verification letter or card. The ADC form on the same site is for a different credential path. Using the wrong form can stall the license. Your state ID needs to be current. Public TCBAP pages have listed a $250 fee and a 60-day window to schedule after pre-registration. Fees and windows change. Read the current TCBAP page before you pay.\n\n## What test day looks like\n\nYou get 150 multiple-choice questions and 3 hours. Of those, 125 count toward the score. The other 25 are pretest items. They are mixed in at random. The screen does not mark them. They do not change pass or fail. IC&RC uses them to try future questions.\n\nEach item has three or four options and one best answer. A blank answer is simply wrong. There is no extra penalty for guessing, so answer every item. A short tutorial and a short survey sit outside the three hours.\n\nBring the government photo ID and the admission letter. Phones, notes, and talking about items afterward are security violations. Scores can be voided for that.\n\n## How the score works\n\nA preliminary result appears when you finish. Official scores go to the member board. IC&RC has said that handoff takes about two to three weeks. IC&RC itself does not release the official score to you.\n\nThe reported number is a scaled score from 200 to 800. Passing is 500. Scaling is a unit change, like inches and centimeters. It lets a slightly harder form and a slightly easier form share the same passing point. This practice app cannot rebuild that scale. It shows how many scored items you got right, plus the percent in each domain. That domain split is what a failing official report gives you to study from.\n\nDo not add or average the four domain percents and call that your exam score. The domains do not contain the same number of items.\n\n## The four domains\n\nThese weights come from the candidate guide based on the 2022 job analysis:\n\n1. Scientific principles of substance use and co-occurring disorders: 25 percent.\n2. Evidence-based screening and assessment: 20 percent.\n3. Evidence-based treatment, counseling, and referral: 30 percent.\n4. Professional, ethical, and legal responsibilities: 25 percent.\n\nDomain III is the biggest block. Science and ethics are tied for second. Study in that rough proportion, then add time wherever your own scores stay soft.\n\n## If the result is not passing\n\nIC&RC requires at least 90 days before a retake. A member board may require a longer wait. After four failed attempts in a row, IC&RC says the board must require remedial work before the next set of attempts.\n\nTexas states its own limit in §562.13: an applicant may take the examination only four times, and all testing must be finished within five years of the registration date. If you are near either limit, ask HHSC or TCBAP how they will apply the rules to your file. Do not guess.\n\nYou may file an administration grievance within 14 days if something about the testing conditions hurt your performance. A grievance does not re-score items and does not overturn a failing result by itself.\n\n## How to use this app\n\nRead one lesson, then take its 10-question quiz. The explanations cover the best answer and the others. Missed items return later on a schedule. When you want a dress rehearsal, use the 150-item, 3-hour exam. Progress lives in this browser. Export the file if you move between your phone and your laptop.\n\n> **Exam trap.** The long case with about 13 questions was removed from the ADC exam in 2017. You will still see short stories, often a paragraph or two followed by a few questions. Texas still wants a separate written case study before you are eligible. Those are two different tasks.\n\nBefore the quiz, fix this reasoning: \"I was at 80 percent in ethics and 60 percent in treatment, so I am around 70 percent overall.\" What is wrong with that math?\n"
+  },
+  {
+    "id": "02",
+    "order": 2,
+    "domain": "0",
+    "minutes": 17,
+    "title": "TAP 21, the eight dimensions, and the 12 core functions",
+    "summary": "How the competency book is organized, and how older core-function language maps onto it.",
+    "remember": [
+      "TAP 21 has four transdisciplinary foundations and eight practice dimensions.",
+      "Competency means knowledge, skills, and attitudes, not knowledge alone.",
+      "Texas defines chemical dependency counseling with the TAP 21 practice dimensions.",
+      "The 12 core functions still show up in exam language. They sit inside the eight dimensions.",
+      "An LCDC may diagnose substance use disorders and may not treat a mental health disorder outside that scope.",
+      "The service recipient can be the person who uses, a family member, or another significant person."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Introduction and model, pp. 1–4",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TAP 21, Practice Dimensions, pp. 35–36",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "26 TAC §562.3, scope of practice",
+        "url": "https://www.law.cornell.edu/regulations/texas/26-Tex-Admin-Code-SS-562-3"
+      }
+    ],
+    "body": "Your main book is TAP 21, *Addiction Counseling Competencies*. SAMHSA published it. The copy you have is the updated edition built around 123 competencies. Texas HHSC points to those competencies when it defines what an LCDC is allowed to do. The IC&RC exam is not a page-by-page quiz on TAP 21, but the job tasks line up with it.\n\n## Two layers in the book\n\nThe first layer is the transdisciplinary foundations. \"Transdisciplinary\" means every profession that works with substance use needs this base, not only counselors. There are four foundations, starting near the front of the book:\n\n- Understanding addiction (printed p. 7)\n- Treatment knowledge (p. 13)\n- Application to practice (p. 19)\n- Professional readiness (p. 27)\n\nThe second layer is the practice dimensions, the counselor's actual work. TAP 21 lists eight, beginning at printed p. 35:\n\n1. Clinical evaluation (p. 37)\n2. Treatment planning (p. 53)\n3. Referral (p. 67)\n4. Service coordination (p. 77)\n5. Counseling (p. 99)\n6. Client, family, and community education (p. 131)\n7. Documentation (p. 141)\n8. Professional and ethical responsibilities (p. 151)\n\nEach competency is spelled out as knowledge, skills, and attitudes. Knowing a fact is not the same as doing the skill, and neither one sticks if the attitude is contempt, rescue, or certainty. Exam items often test the skill in a short story: what should the counselor do next?\n\n## The 12 core functions\n\nOlder training, including many exam items, still uses the 12 core functions. They did not disappear. They sit inside the eight dimensions.\n\n- Screening, intake, and assessment belong to clinical evaluation.\n- Treatment planning is its own dimension.\n- Referral is its own dimension.\n- Case management and consultation with other professionals sit inside service coordination.\n- Counseling and crisis intervention sit inside counseling.\n- Client education, and a good share of orientation, sit inside client, family, and community education.\n- Reports and record keeping are documentation.\n- Ethics run through professional readiness and through the ethics dimension.\n\nIf an item says \"which core function is this,\" name the function. If it says \"which practice dimension,\" use the TAP 21 name. Screening is not the same task as assessment. Intake is not treatment planning. Referral is not finished when you hand over a phone number. Follow-up is part of the work.\n\n## What Texas says you may do\n\n26 TAC §562.3 ties the license to the profession's ethical standards and to the knowledge, skills, and abilities in the rules. In plain language, HHSC describes it this way:\n\n- You help people understand substance problems, set goals, and plan action.\n- The person you serve may be the person who uses, a family member, or someone else in a significant relationship with that person.\n- You may diagnose substance use disorders.\n- You are not qualified to treat a mental health disorder, and you are not qualified to do family counseling when the presenting problem does not include substance use.\n- You may not use techniques that are past your competence.\n\nThat scope rule is one of the highest-yield ethics ideas on a Texas intern's exam. When the story moves into trauma processing, marital therapy, or a psychiatric crisis you are not trained to treat, the best answer is usually to stabilize, consult, and refer. It is not to try harder inside a session you are not equipped to run.\n\n## How the lessons are ordered\n\nThe next lessons follow the exam blueprint, not the page order of the book. Science and drugs come first, then screening and placement, then counseling and referral, then ethics, confidentiality, Texas rules, and the chart. You will keep meeting TAP 21 language the whole way. When a lesson cites a printed page, that page number is the one in the book, not the PDF viewer count.\n\n> **Exam trap.** \"Case management\" in core-function language and \"service coordination\" in TAP 21 are the same neighborhood of work. Do not treat them as opposing answers unless the question forces one vocabulary.\n\nBefore the quiz: A counselor spends the first hour gathering substance history, mental status, and family information, then builds a problem list. Which two tasks just happened, and which task has not started yet?\n"
+  },
+  {
+    "id": "03",
+    "order": 3,
+    "domain": "1",
+    "minutes": 18,
+    "title": "How addiction changes the brain",
+    "summary": "Reward circuits, tolerance, craving, and what the disease model does and does not say.",
+    "remember": [
+      "The reward circuit most often tested runs from the ventral tegmental area to the nucleus accumbens, with links into the prefrontal cortex.",
+      "Tolerance, withdrawal, and craving are related and they are not the same thing.",
+      "The disease model describes a chronic condition. It does not erase responsibility for recovery actions.",
+      "Repeated alcohol withdrawals can become more severe. That pattern is called kindling.",
+      "Cross-tolerance means one drug covers withdrawal from a related drug. Alcohol and benzodiazepines do this. Alcohol and opioids do not."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Understanding Addiction, pp. 7–12",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "NIDA drug facts",
+        "url": "https://nida.nih.gov/research-topics/publications/drugfacts"
+      },
+      {
+        "label": "NIAAA alcohol and the brain",
+        "url": "https://www.niaaa.nih.gov/alcohols-effects-health"
+      }
+    ],
+    "body": "Domain I is a quarter of the exam. It starts with a simple idea that still gets twisted in answers: repeated drug use changes the brain systems that mark reward, stress, and self-control. Those changes help explain why a person can want to stop and still use.\n\n## The circuit you should be able to name\n\nThe pathway exam items usually mean is the mesolimbic dopamine pathway. Cells in the ventral tegmental area project to the nucleus accumbens. That circuit also talks to the prefrontal cortex, the region involved in judgment, delay, and stopping an impulse. Many drugs increase dopamine signaling in this path, faster and larger than ordinary rewards like food. The brain learns the drug, the cues around it, and the relief it brings.\n\nOver time the system adapts. Receptors and release patterns shift. Ordinary pleasures can feel flat. Cues such as a corner, a paycheck, or a feeling can trigger wanting even when the person is not in acute withdrawal. That cue-triggered wanting is one form of craving. Withdrawal-driven craving is another. Both matter in treatment. They are not proof that the person \"does not want recovery.\"\n\n## Tolerance and withdrawal\n\nTolerance means a larger dose is needed for the same effect, or the same dose does less. It can come from the liver clearing a drug faster, from brain receptors adapting, or from learned compensation. Tolerance is one clinical sign. It is not, by itself, a diagnosis.\n\nWithdrawal is the rebound when a drug that the body has adapted to is reduced or stopped. Depressant withdrawal can be medically dangerous. Stimulant withdrawal is usually miserable and can include deep depression, and it is less often life-threatening. Craving can continue long after the acute withdrawal syndrome ends. Detox is not treatment of the whole disorder.\n\nKindling is the pattern in which repeated alcohol withdrawal episodes become more severe, including a higher seizure risk. A client who says, \"I have quit on my own a dozen times,\" may be describing a rising medical risk, not a success story.\n\n## Models, and the one the field uses\n\nSeveral models try to explain addiction. You should be able to tell them apart:\n\n- The moral model treats addiction as a choice or a character failure.\n- Psychological models emphasize learning, coping, or underlying conflict.\n- Sociocultural models emphasize family, peers, poverty, and availability.\n- The disease model, used by NIDA and by ASAM's short definition, treats addiction as a chronic, treatable condition involving brain reward, motivation, memory, and control circuits.\n- The biopsychosocial model holds all of the real contributors at once: body, mind, and context. TAP 21 expects counselors to think this way.\n\nThe disease model does not say the person is helpless. It says the condition is not cured by shame, and that recurrence is a feature of the illness rather than proof that counseling failed. Recovery still asks for daily actions: appointments, medicines when they are indicated, avoidance of high-risk cues, and honest reporting.\n\n## Cross-tolerance\n\nCross-tolerance happens inside a drug class that shares a mechanism. Alcohol, benzodiazepines, and barbiturates all push the GABA system and can cover one another's withdrawal to a meaningful degree. That is why a medically supervised alcohol withdrawal often uses a benzodiazepine. Opioids share tolerance with other opioids. They do not share it with alcohol. A person dependent on heroin is not protected from alcohol withdrawal by taking an opioid, and the reverse is also true.\n\n> **Exam trap.** If an item asks what cross-tolerance develops between alcohol and another drug, the usual best answer is a benzodiazepine, not cannabis, not an amphetamine, and not an opioid. That pairing is in the public candidate-guide sample set.\n\nBefore the quiz: A client says, \"If addiction is a disease, nothing I do matters.\" Answer in two sentences. Include both the brain change and the recovery action.\n"
+  },
+  {
+    "id": "04",
+    "order": 4,
+    "domain": "1",
+    "minutes": 16,
+    "title": "Risk, protection, and why use starts",
+    "summary": "Family history, trauma, early use, and the factors that lower risk.",
+    "remember": [
+      "Risk is probabilistic. A family history raises risk. It does not guarantee a disorder.",
+      "Heritability estimates for alcohol use disorder are often taught in the range of about 40 to 60 percent.",
+      "Early first use, trauma, peers who use, easy access, and co-occurring mental health conditions raise risk.",
+      "Protective factors include stable adults, school connection, coping skills, and delayed first use.",
+      "Adverse childhood experiences are a screening clue, not a diagnosis."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Understanding Addiction, pp. 7–12",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "NIAAA alcohol facts",
+        "url": "https://www.niaaa.nih.gov/alcohols-effects-health"
+      },
+      {
+        "label": "TIP 57, trauma-informed care",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK207201/"
+      }
+    ],
+    "body": "Domain I asks you to identify risk factors, not to blame a family or to predict a life. Risk factors raise the chance of a substance use disorder. Protective factors lower it. Most people with several risk factors never develop a severe disorder. Some people with few obvious risks do. The exam wants the factors, and it wants you to avoid absolute language.\n\n## What tends to raise risk\n\nFamily history is the factor items return to most often. Close relatives with alcohol or other drug disorders raise a person's risk. Twin and adoption research is why teachers cite a heritability range of roughly 40 to 60 percent for alcohol use disorder. Genes are not a script. They interact with drinking patterns, trauma, and the environment. A useful sentence for clients is: \"This runs in families, and it is not a sentence.\"\n\nOther risk factors you should be able to list:\n\n- Starting use young, while the brain is still developing control circuits.\n- Friends who use, and a community where the drug is easy to get.\n- Trauma, including adverse childhood experiences, violence, and chronic stress.\n- Mental health conditions such as depression, anxiety, PTSD, ADHD, and bipolar disorder. People sometimes use to change how they feel. That pattern has a name in the literature, the self-medication hypothesis. It is a hypothesis, not an excuse to skip a real assessment of both conditions.\n- School failure, poor parental monitoring, and housing or income instability.\n\nSex and gender change the picture in specific ways. Women often reach health consequences of alcohol at lower doses and after fewer years than men. Pregnancy adds a second patient. None of that belongs in a stereotype. It belongs in the history you take.\n\n## What tends to lower risk\n\nProtective factors are just as testable, and they belong in a strengths-based plan. Connection to a stable adult, success and belonging at school, skills for handling feelings, clear family rules, and a later age of first use all push risk down. Religion or spiritual practice can be protective when it is the client's own resource. It is not something you assign.\n\nTAP 21 asks counselors to understand social, political, and cultural context, not only the individual. Poverty, discrimination, advertising, and liquor-outlet density are part of the story. A good answer on a vignette does not scold a teenager for \"bad choices\" and ignore a house where adults drink every night.\n\n## How to talk about risk without harm\n\nOn the exam, the wrong answers usually overclaim. \"His father drank, so he is an alcoholic\" is not a clinical statement. \"No one in her family drank, so this cannot be a substance use disorder\" is also wrong. Risk is not diagnosis. Diagnosis comes from the pattern of symptoms, which is a later lesson.\n\nAdverse childhood experiences, often collected with the ACE questions, are a clue that trauma may be in the history. A high count is not a disorder and not a placement decision by itself. It should change how carefully you ask, and how quickly you make the room feel safe.\n\n> **Exam trap.** Family members of people with alcohol use disorders have been linked in older exam items to stress-related physical problems, including gastrointestinal trouble. The teaching point is that family stress is real. It is not that every relative will develop one specific disease.\n\nBefore the quiz: Name two risk factors and two protective factors you would actually write into an adolescent assessment, and one sentence you would not write because it treats risk as destiny.\n"
+  },
+  {
+    "id": "05",
+    "order": 5,
+    "domain": "1",
+    "minutes": 16,
+    "title": "Patterns and the course of a substance problem",
+    "summary": "From first use to a disorder, including blackouts, routes, and older stage language.",
+    "remember": [
+      "Use, risky use, and a disorder are a continuum. The old word abuse is not a current diagnosis.",
+      "Route of use changes how fast a drug hits the brain. Inhaled and injected routes are fastest.",
+      "A blackout is amnesia during intoxication, not passing out. The person may have been awake and active.",
+      "Jellinek's phases are historical. DSM criteria are what you use to evaluate a current disorder.",
+      "Polysubstance use is the common real-world pattern, and interactions matter more than any single drug sheet."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Understanding Addiction, pp. 7–12",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "NIAAA",
+        "url": "https://www.niaaa.nih.gov/alcohols-effects-health"
+      }
+    ],
+    "body": "The exam asks how substance problems behave over time. People do not wake up in the late stage of a disorder. There is a pattern: first exposures, more regular use, rising consequences, and a shrinking set of other rewards. Your job in an assessment is to describe that pattern clearly enough that a plan can match it.\n\n## A continuum, not a label fight\n\nCurrent language moves from use, to risky or harmful use, to a substance use disorder that can be mild, moderate, or severe. The word \"abuse\" used to be a diagnosis. It is not one in the DSM-5 framework, and it often sounds like a moral judgment. \"Dependence\" used to mean a separate diagnosis. In current DSM language, tolerance and withdrawal are two criteria inside one disorder, and the word dependence is easy to confuse with physical dependence on a prescribed medicine. Be precise. A person can be physically dependent on a beta blocker and not have a substance use disorder. A person can have a severe alcohol use disorder and, early on, show few withdrawal signs.\n\nOlder courses still teach E. M. Jellinek's phases of alcoholism: pre-alcoholic, prodromal, crucial, and chronic. You may see those words in an item. Treat them as history. Do not use them in place of a current symptom count.\n\n## What actually changes across the course\n\nEarly on, use often looks experimental or social. The drug effect is the point. Later, more of the week is organized around getting the drug, using it, and recovering from it. Roles start to slip: work, parenting, school. The person may narrow friends to people who use the same way. Health problems arrive later for many drugs, which is why waiting for cirrhosis or a collapsed vein before you take the problem seriously is a mistake.\n\nSet and setting still matter. Set is the person's mood and expectation. Setting is the place and the people. The same dose can feel different in a safe room and in a chaotic one. That does not make the pharmacology optional. It explains why a history should include both.\n\nRoute changes speed. Smoking and injecting deliver a drug to the brain in seconds. Swallowing is slower and, for some drugs, loses a share of the dose to first-pass metabolism in the liver. Faster routes tend to be more reinforcing. They also raise overdose and infection risk.\n\n## Blackouts, and other signs people misname\n\nAn alcohol blackout is a period of amnesia for events that happened while the person was intoxicated. In an en bloc blackout the memory is not stored. In a fragmentary, or \"brownout,\" memory, pieces can return with cues. The person may have been walking, talking, and driving. Unconsciousness is a different event. If a client says, \"I blacked out,\" ask what they mean: no memory, or they were unconscious, or both.\n\nOther course markers you should listen for: using more than planned, failed attempts to cut down, spending a great deal of time on the drug, giving up activities, using in dangerous situations, and continuing despite a known problem. Those are the shape of the later diagnostic lesson. Learn them here as a story, not as a checklist to recite without a time frame.\n\n## Families adapt, and the pattern includes them\n\nPeople close to the client often reorganize around the use. They may cover shifts, hide bottles, or stop inviting friends over. Older family literature gave children roles such as hero, scapegoat, lost child, and mascot. Those words still appear in classrooms. Treat them as descriptions people have found familiar, not as diagnoses, and do not assign a role to a child you have not met. The clinical point is smaller: the disorder stresses the household, and the household's adaptations can accidentally make use easier. Helping a family stop covering consequences is not the same thing as attacking them.\n\n> **Exam trap.** Polysubstance use is not a footnote. Alcohol plus a benzodiazepine, or alcohol plus an opioid, can depress breathing far more than either drug alone. A history that lists only \"the drug they like best\" is an incomplete history.\n\nBefore the quiz: A man was awake at a party, argued with his brother, and drove home. In the morning he remembers none of it. What do you call that, and what do you not call it?\n"
+  },
+  {
+    "id": "06",
+    "order": 6,
+    "domain": "1",
+    "minutes": 18,
+    "title": "Pharmacology you can use in the room",
+    "summary": "Classes, agonists, schedules, half-life, and the interactions that hurt people.",
+    "remember": [
+      "Classify drugs by effect: depressants, stimulants, opioids, cannabis, hallucinogens, inhalants, nicotine.",
+      "An agonist activates a receptor. An antagonist blocks it. A partial agonist activates it with a ceiling.",
+      "Half-life is the time to clear half a dose. It helps explain onset and length of withdrawal.",
+      "Schedule I means high misuse potential and no accepted medical use under the federal scheme. Heroin and LSD are the clean examples.",
+      "Alcohol plus benzodiazepines, and alcohol plus opioids, can fatally slow breathing."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Understanding Addiction and Treatment Knowledge, pp. 7–18",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "NIDA drug facts",
+        "url": "https://nida.nih.gov/research-topics/publications/drugfacts"
+      }
+    ],
+    "body": "You will not prescribe. You still have to recognize class, danger, and interaction well enough to know when a person needs a medical setting today. Domain I items on pharmacology are usually that practical.\n\n## Sort by what the drug does\n\nLegal category and effect category are not the same list. For clinical work, sort by effect:\n\n- Depressants slow the central nervous system. Alcohol, benzodiazepines, barbiturates, and many sleep medicines live here.\n- Stimulants speed it up. Cocaine, methamphetamine, other amphetamines, and caffeine in a much milder way.\n- Opioids act at opioid receptors. Heroin, fentanyl, oxycodone, morphine, methadone, and buprenorphine.\n- Cannabis has its own receptors. THC is the main intoxicating compound.\n- Hallucinogens change perception. LSD and psilocybin are the classic examples. PCP and ketamine are dissociatives and behave differently in an emergency.\n- Inhalants are fumes from solvents, fuels, and gases. They are a separate medical danger.\n- Nicotine is its own highly reinforcing drug, usually delivered by smoke or vapor.\n\nA client who says \"pills\" has not given you a class. A benzodiazepine and an opioid tablet can look similar and kill in different ways.\n\n## Agonist, antagonist, partial agonist\n\nAn agonist turns a receptor on. Heroin and methadone are opioid agonists. Full agonists can keep depressing breathing as the dose rises.\n\nAn antagonist occupies the receptor and blocks the agonist. Naloxone reverses an opioid overdose. Naltrexone blocks opioid effects and is also used for alcohol. Flumazenil blocks benzodiazepines. Giving an antagonist to a dependent person can precipitate withdrawal. With flumazenil, that precipitated withdrawal can include seizures, so it is not a casual antidote in someone who takes benzodiazepines every day.\n\nA partial agonist turns the receptor on only partway and has a ceiling. Buprenorphine is the example you must know. The ceiling is one reason it depresses breathing less than full agonists. Because it binds tightly, it can also knock a full agonist off the receptor and trigger withdrawal if you give it too soon.\n\n## Half-life, potentiation, and schedules\n\nHalf-life is how long it takes to eliminate half the drug. Short-half-life drugs leave fast, so withdrawal can start sooner and feel sharper. Alprazolam is a common example. Long-half-life drugs such as diazepam or methadone linger, so withdrawal can start later and last longer. Methadone's long and variable half-life is also why dose increases have to be slow. The drug is still accumulating from yesterday.\n\nPotentiation, or synergism, means the combination is more dangerous than the sum of the parts. Alcohol with a benzodiazepine, and alcohol with an opioid, are the pairs that show up in deaths. Cocaine taken with alcohol forms cocaethylene in the liver, a compound that lasts longer and stresses the heart.\n\nThe federal Controlled Substances Act sorts drugs into schedules. Schedule I is high potential for misuse and no currently accepted medical use, with a lack of accepted safety. Heroin and LSD are the examples to memorize. Schedule II drugs have a medical use and a high potential for misuse. Fentanyl, oxycodone, methamphetamine, and cocaine sit here. Schedules III through V step down. Cannabis scheduling has been in motion: state medical products and FDA-approved marijuana products were placed in Schedule III by a 2026 Justice Department order, while other marijuana remained Schedule I and a broader reschedule was not final as this lesson was written. On an exam item, do not hang a whole answer on \"cannabis is always Schedule I.\" Use heroin or LSD when the question wants a clean Schedule I example, and classify cannabis by its effects either way.\n\n> **Exam trap.** Cross-tolerance and potentiation are different words. Cross-tolerance is shared adaptation inside a class. Potentiation is a combination that hits harder. An item will offer both. Read the verb.\n\nBefore the quiz: A client takes alprazolam every night and drinks a pint of vodka. In one sentence, name the class interaction and the body system you are worried about.\n"
+  },
+  {
+    "id": "07",
+    "order": 7,
+    "domain": "1",
+    "minutes": 18,
+    "title": "Alcohol and other sedatives",
+    "summary": "Intoxication, the withdrawal clock, and why sedative withdrawal can kill.",
+    "remember": [
+      "Alcohol withdrawal can cause seizures and delirium tremens. It is a medical emergency when severe.",
+      "Tremors often begin within 6 to 12 hours, seizures often within 12 to 48 hours, and delirium tremens often within 48 to 72 hours.",
+      "Benzodiazepines and barbiturates share this danger. Do not stop them abruptly in a dependent person.",
+      "Wernicke encephalopathy is a thiamine emergency: confusion, eye-movement problems, unsteady gait.",
+      "CIWA-Ar is a withdrawal severity scale. It is not a diagnosis of alcohol use disorder."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Understanding Addiction, pp. 7–12",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "NIAAA",
+        "url": "https://www.niaaa.nih.gov/alcohols-effects-health"
+      }
+    ],
+    "body": "Alcohol is still the drug you will see most. Sedatives such as benzodiazepines and barbiturates ride the same general nervous-system brake. The exam expects the intoxication picture, the withdrawal clock, and the medical problems that follow years of heavy drinking.\n\n## What alcohol does\n\nAlcohol increases GABA activity, the brain's main inhibitory system, and dampens glutamate, the main excitatory system. During intoxication the person is slowed: poor coordination, slurred speech, lowered inhibitions, and, at higher blood alcohol levels, vomiting, stupor, and depressed breathing. Mixing alcohol with another sedative or an opioid moves that danger leftward. A lower dose can stop breathing.\n\nChronic heavy drinking injures more than the brain. You should recognize cirrhosis and other liver disease, pancreatitis, gastrointestinal bleeding, cardiomyopathy, neuropathy, and cancers linked to alcohol. In pregnancy, alcohol can injure the fetus. There is no known safe amount to promise a pregnant client. Wernicke encephalopathy, from thiamine deficiency, looks like confusion, abnormal eye movements, and ataxia. It is an emergency. If it is missed, Korsakoff syndrome can follow, with severe memory gaps and confabulation. Food and thiamine are medical care. Your role is to recognize the picture and get that care now, not next week.\n\n## The withdrawal clock\n\nWhen a dependent person stops, glutamate rebounds. The nervous system is too loud. Mild withdrawal often starts within about 6 to 12 hours: tremor, anxiety, sweating, nausea, headache, and a fast pulse. Seizures, usually generalized, are most often seen in the 12-to-48-hour window. Delirium tremens is later, often 48 to 72 hours after the last drink, sometimes a bit later. The person is confused, disoriented, severely autonomic (fever, very fast heart rate, sweating), and may hallucinate. DTs can kill. Hallucinations can also occur earlier, without the full delirium. Any of this in your office is a transfer, not a counseling session.\n\nThe CIWA-Ar (Clinical Institute Withdrawal Assessment for Alcohol, Revised) is a symptom scale clinicians use to track severity and to guide medical protocols. A high score means severe withdrawal. It does not diagnose an alcohol use disorder, and a low score does not mean the person is safe if they are early in the clock and still have alcohol on board.\n\nMedical withdrawal management for alcohol usually uses a benzodiazepine protocol, fluids, electrolytes, thiamine, and monitoring. Counselors do not choose the milligrams. They do need to know why a benzodiazepine is rational: cross-tolerance inside the sedative class. They also need to know that \"sweat it out at home\" is a dangerous plan for a person with prior withdrawal seizures, very heavy daily use, serious medical illness, or older age.\n\n## Benzodiazepines, barbiturates, and similar drugs\n\nBenzodiazepines (diazepam, alprazolam, clonazepam, lorazepam, and others) and barbiturates can produce a withdrawal syndrome that also includes seizures and can be fatal. Short-acting drugs tend to start sooner. Long-acting drugs can delay the first signs, which fools people into thinking they are fine on day one. Z-drugs used for sleep are not a free pass. They are sedatives too.\n\nA person who has been on a prescribed benzodiazepine for months needs a medical taper, not a lecture and a sudden stop. Distinguish misuse from a prescribed dependence that still requires a careful discontinuation plan. Both can be true.\n\nGHB is another depressant, sometimes discussed with \"club\" drugs. Its sedation can be profound, and its withdrawal in a dependent person can be severe and medical.\n\n> **Exam trap.** Stimulant withdrawal and alcohol withdrawal are not interchangeable emergencies. Agitation plus confusion plus a heavy drinking history is not \"just anxiety.\" Ask about the last drink and about prior seizures.\n\nBefore the quiz: Last drink was yesterday morning. Tonight the person is sweaty, shaking, and had a seizure at lunch. What window is this, and what level of care are you thinking about?\n"
+  },
+  {
+    "id": "08",
+    "order": 8,
+    "domain": "1",
+    "minutes": 18,
+    "title": "Opioids, overdose, and medications",
+    "summary": "The triad, withdrawal, naloxone, and the three medicines used to treat opioid use disorder.",
+    "remember": [
+      "Opioid overdose triad: slow or stopped breathing, pinpoint pupils, and unconsciousness or unresponsiveness.",
+      "Opioid withdrawal feels terrible and is rarely fatal in a healthy adult. Pregnancy and severe medical illness are exceptions.",
+      "Naloxone reverses overdose and wears off. Fentanyl may need repeat doses. Stay with the person and get emergency care.",
+      "Methadone is a full agonist. Buprenorphine is a partial agonist. Naltrexone is an antagonist and requires the person to be opioid-free first.",
+      "Giving buprenorphine too early precipitates withdrawal."
+    ],
+    "sources": [
+      {
+        "label": "TIP 63, Medications for Opioid Use Disorder",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535270/"
+      },
+      {
+        "label": "NIDA drug facts",
+        "url": "https://nida.nih.gov/research-topics/publications/drugfacts"
+      },
+      {
+        "label": "TAP 21, Treatment Knowledge, pp. 13–18",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Opioids attach to opioid receptors. The mu receptor is the one tied to pain relief, euphoria, and slowed breathing. Heroin, fentanyl, oxycodone, hydrocodone, morphine, codeine, methadone, and buprenorphine all matter in this lesson. Fentanyl is far more potent than heroin by weight, which is why a dose that looks small can stop breathing, and why the street supply is unpredictable.\n\n## Overdose\n\nThe classic triad is respiratory depression, pinpoint pupils, and markedly decreased consciousness. The person may gurgle, have blue or gray lips or nails, and will not wake. Naloxone is the reversal drug. It is an antagonist. It can be given in the nose or by injection. Because fentanyl is potent and some opioids outlast a single naloxone dose, the person can slip back under. Call emergency services even if they wake up. Naloxone will also precipitate withdrawal in a dependent person. That misery is preferable to death. Withdrawal from naloxone is not a reason to skip the dose.\n\nPupils are a clue, not a law. A person who also took a stimulant, or who has a head injury, may not show pinpoint pupils. Slow breathing is the sign you act on.\n\n## Withdrawal\n\nShort-acting opioids such as heroin often produce withdrawal within about 8 to 12 hours after the last dose, peaking over the next couple of days. Methadone withdrawal starts later and lasts longer. The picture is flu-like and miserable: yawning, tearing, runny nose, gooseflesh, muscle aches, nausea, diarrhea, insomnia, dilated pupils, and powerful craving. The COWS (Clinical Opiate Withdrawal Scale) rates severity. In an otherwise healthy adult, opioid withdrawal is rarely the thing that kills. Alcohol and benzodiazepine withdrawal are the deadly sedative syndromes. Do not mix those sentences up on an item.\n\nExceptions matter. Withdrawal in pregnancy can threaten the pregnancy. Severe medical illness, dehydration, and suicide risk change the plan. Neonates exposed in utero can develop neonatal opioid withdrawal syndrome and need medical care. A counselor's job is to get pregnant clients to prenatal care and to a prescriber who knows medications for opioid use disorder. Abrupt withdrawal is not the default kindness in pregnancy.\n\n## Three medicines\n\nMedication for opioid use disorder is evidence-based treatment. It is not a failure of \"real recovery.\" TAP 21's treatment-knowledge foundation expects counselors to know the major tools.\n\n- Methadone is a full agonist, long acting, usually dispensed through an opioid treatment program. It prevents withdrawal and reduces craving when the dose is enough. It can depress breathing, especially during induction or if it is mixed with sedatives. It can affect heart rhythm. Dose changes belong to the medical team.\n- Buprenorphine is a partial agonist with a ceiling on opioid effects and a very tight grip on the receptor. It can be prescribed in office settings under the current federal rules. If a full agonist is still on board, buprenorphine can precipitate withdrawal. Induction timing is a medical decision. You should be able to explain why \"I took a strip and felt worse\" happens.\n- Naltrexone is an antagonist. Oral tablets and an extended-release injection exist. It can help prevent return to opioid use only if the person is fully detoxified first, often cited as about 7 to 10 days for short-acting opioids and longer after methadone. Given too soon, it precipitates withdrawal. It is also a medicine for alcohol use disorder. It is not an overdose reversal drug. That job is naloxone.\n\nOther medicines you may hear: clonidine eases some autonomic withdrawal symptoms and is not an opioid. Disulfiram, acamprosate, and naltrexone are alcohol medicines, not opioid agonists. Disulfiram makes drinking extremely unpleasant and stresses the liver. Acamprosate is cleared by the kidneys and is used to support abstinence. None of these are chosen by the counselor. All of them belong in a competent referral and in client education.\n\n> **Exam trap.** A positive opioid test in a person on methadone or buprenorphine may be the treatment, not a relapse. Ask what the lab was ordered to detect before you confront.\n\nBefore the quiz: A friend is unconscious, breathing four times a minute, with pinpoint pupils. What do you do first, and what do you not do?\n"
+  },
+  {
+    "id": "09",
+    "order": 9,
+    "domain": "1",
+    "minutes": 18,
+    "title": "Stimulants, cannabis, hallucinogens, inhalants, and nicotine",
+    "summary": "The rest of the drug classes: what intoxication looks like, and what withdrawal does not look like.",
+    "remember": [
+      "Stimulant emergencies are cardiac and psychiatric. Withdrawal is a crash with depression and suicide risk, not seizures like alcohol.",
+      "Cannabis withdrawal is real: irritability, sleep trouble, low appetite. It is not medically dangerous in the alcohol sense.",
+      "PCP intoxication can be a medical and safety emergency: nystagmus, high blood pressure, unpredictable agitation.",
+      "Inhalants can cause sudden death by heart rhythm. There is no safe 'small huff.",
+      "Nicotine withdrawal is irritability, poor concentration, and craving. It is highly reinforcing and worth treating."
+    ],
+    "sources": [
+      {
+        "label": "NIDA drug facts",
+        "url": "https://nida.nih.gov/research-topics/publications/drugfacts"
+      },
+      {
+        "label": "TAP 21, Understanding Addiction, pp. 7–12",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Once alcohol and opioids are solid, the rest of Domain I is pattern recognition. Learn the intoxication picture, the main medical danger, and whether withdrawal itself can kill.\n\n## Stimulants\n\nCocaine and the amphetamines, including methamphetamine, dump dopamine and other monoamines into the synapse. Intoxication looks sped up: dilated pupils, high pulse and blood pressure, little need for sleep or food, talkativeness, and, as the dose climbs, anxiety, paranoia, and stereotyped picking at the skin. Formication, the feeling of insects crawling, is a classic heavy-use sign. Heart attack, stroke, seizure, and dangerously high temperature are the emergencies. Route matters. Smoking crack or injecting cocaine hits fast. Methamphetamine lasts much longer than cocaine, so the binge and the psychosis can run for days.\n\nThe crash is the withdrawal: exhaustion, long sleep, hunger, low mood, and intense craving. There is no alcohol-like seizure syndrome to manage in a typical stimulant withdrawal. There is a real suicide risk when the mood drops. Do not tell a crashing client that they are \"just tired\" and send them off alone if they are talking about death.\n\nThe Matrix model is a structured outpatient approach built around stimulants. Contingency management, which rewards verified abstinence, has some of the strongest evidence in this class. You do not have to run those models to recognize them as legitimate, not as bribes.\n\n## Cannabis\n\nTHC acts at cannabinoid receptors. Intoxication includes altered time sense, red eyes, increased appetite, slower reaction time, and anxiety or paranoia in some people. Heavy, early, and high-potency use is associated with a higher risk of psychosis in people who are already vulnerable. Cannabis hyperemesis is repeated severe vomiting in heavy users that may ease temporarily with hot showers. Withdrawal after daily use can include irritability, anxiety, insomnia, vivid dreams, lowered appetite, and restlessness. It is uncomfortable. It is not delirium tremens.\n\nDetection in urine lasts longer than a weekend for a daily user, sometimes weeks. A positive test does not tell you the person is intoxicated today. That testing point returns in a later lesson. Remember it when a stimulant or alcohol item tries to borrow cannabis kinetics.\n\n## Hallucinogens and dissociatives\n\nLSD and psilocybin alter perception and mood. A difficult intoxication (\"bad trip\") is best handled with safety, a calm room, and reassurance. There is no classic withdrawal syndrome. Hallucinogen persisting perception symptoms are uncommon and are not the same as a flashback story from a movie. MDMA is both a stimulant and a serotonergic drug. The acute dangers are overheating, low sodium from overdrinking water, and the serotonin effects. The mood dip in the days afterward is common.\n\nPCP and ketamine are dissociatives. PCP intoxication is the one to treat as dangerous: vertical or horizontal nystagmus, hypertension, reduced pain sensation, and agitation that can become violent. Do not try to \"talk someone down\" from PCP the way you might sit with an LSD intoxication. This is a medical and safety problem.\n\n## Inhalants and nicotine\n\nInhalants include solvents, paints, fuels, and nitrites. They are easy for adolescents to obtain. Acute effects look like alcohol at first, then more confusion. The distinctive danger is sudden sniffing death: a fatal heart rhythm, sometimes on the first use, especially if the person is startled or exerts themselves. Chronic use injures the brain, liver, kidneys, and bone marrow. There is no counseling intervention during acute intoxication except getting emergency care.\n\nNicotine reaches the brain in seconds when smoked and is one of the more reinforcing drugs counselors under-ask about. Withdrawal is irritability, anxiety, low concentration, increased appetite, and craving, peaking in the first week. Nicotine replacement, varenicline, and bupropion are medical tools. Asking about tobacco belongs in every history. It is not a side topic you add if there is time.\n\nCaffeine can cause a mild withdrawal headache and fatigue. It is rarely the clinical focus. Do not let a caffeine answer steal a question that is really about nicotine or a stimulant use disorder.\n\n> **Exam trap.** \"No withdrawal\" is almost never the best description of daily cannabis, daily nicotine, or a stimulant crash. \"Life-threatening withdrawal\" belongs to alcohol and other sedatives, not to these classes.\n\nBefore the quiz: Sort these four into \"withdrawal can be medically dangerous\" or \"withdrawal is mostly distress and psychiatric risk\": alcohol, methamphetamine, alprazolam, cannabis.\n"
+  },
+  {
+    "id": "10",
+    "order": 10,
+    "domain": "1",
+    "minutes": 17,
+    "title": "Co-occurring mental health and medical illness",
+    "summary": "What to recognize, what an LCDC may diagnose, and when the body is the emergency.",
+    "remember": [
+      "Integrated care treats substance use and mental health together. Sequential 'get sober first, then we will talk' is often a failed plan.",
+      "In Texas, an LCDC may diagnose substance use disorders and is not qualified to treat a mental health disorder.",
+      "Recognize danger signs. Do not invent a psychiatric diagnosis to sound thorough.",
+      "Injection use raises HIV, hepatitis C, abscess, and heart-valve infection risk.",
+      "Suicidal ideation with a plan, means, and intent is an emergency, not a topic for next week's group."
+    ],
+    "sources": [
+      {
+        "label": "TIP 42, co-occurring disorders",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571024/"
+      },
+      {
+        "label": "26 TAC §562.3",
+        "url": "https://www.law.cornell.edu/regulations/texas/26-Tex-Admin-Code-SS-562-3"
+      },
+      {
+        "label": "TAP 21, Understanding Addiction, pp. 7–12",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Most people you will sit with are not dealing with a substance problem in an otherwise untouched life. Mood, anxiety, trauma, psychosis, pain, liver disease, and infections travel with use. Domain I asks you to recognize the signs. It does not ask you to become a psychiatrist or a physician.\n\n## Mental health conditions you should recognize\n\nLearn the picture, not a fake diagnostic interview.\n\nDepression: low mood, loss of interest, sleep and appetite change, guilt, low energy, poor concentration, thoughts of death. Stimulant withdrawal can mimic this. So can alcohol. A depression that was present during long sober periods is a clue that it may be independent rather than only substance-induced.\n\nAnxiety and panic: persistent worry, tension, panic attacks with a surge of fear and body symptoms. Alcohol and benzodiazepine withdrawal produce anxiety. Do not assume every anxious person in week one of sobriety has an anxiety disorder, and do not assume they do not.\n\nBipolar disorder: episodes of distinctly elevated or irritable mood, less need for sleep, racing thoughts, grandiosity, and risky behavior, lasting days, not just an evening of cocaine. Stimulant intoxication can look like mania. The history of episodes during abstinence helps sort them. Sorting them is a prescriber's job if you are not trained to diagnose psychiatric disorders.\n\nPsychosis: hallucinations, delusions, disorganized thinking. Stimulants and PCP can cause this. So can alcohol withdrawal. Schizophrenia has a longer course and is not diagnosed from one intoxicated night. Safety comes first. Insight-oriented counseling does not.\n\nPTSD: intrusion, avoidance, negative mood shifts, and hyperarousal after trauma. Asking gently whether bad things have happened is different from unpacking the trauma in session one. TIP 57 is the trauma lesson later. For now, know that PTSD and substance use travel together often, and that pushing a detailed trauma narrative before the person is stable can harm.\n\nPersonality patterns, especially borderline and antisocial patterns, show up in training stories. They are not insults and not a reason to deny care. They do change how you hold boundaries.\n\nTIP 42's teaching point is integration. When both a substance use disorder and a mental health condition are active, treating only one and postponing the other tends to fail. You still stay inside your license. In Texas, §562.3 says an LCDC is not qualified to treat a mental health disorder. The practical reading is: screen, support, coordinate, and refer. Do not run a psychiatric treatment you are not trained and licensed to provide. Do not ignore the mental health symptoms either.\n\n## Medical conditions\n\nAlcohol: liver disease, pancreatitis, gastritis, neuropathy, thiamine deficiency, hypertension, cancers.\n\nStimulants: heart attack, stroke, dental destruction with methamphetamine, skin picking and sores, severe weight loss.\n\nOpioids and injection: overdose, constipation, low sex hormones with long use, abscesses, cellulitis, endocarditis (infected heart valves), HIV, and hepatitis B and C. Sharing any injection equipment counts, not only needles. Sexual risk rises with intoxication. Ask, and offer testing pathways.\n\nInhalants and smoking: lung injury, chronic obstructive lung disease, sudden death from inhalants.\n\nAny drug: poor nutrition, falls, seizures, and sexually transmitted infections.\n\nA person who is yellow, confused, febrile, short of breath, pregnant and withdrawing, or actively suicidal is not in the right level of care if they are only in your weekly group. Domain II will turn this recognition into a placement decision. The science has to come first or the placement is a guess.\n\n> **Exam trap.** \"Refer out and end contact\" is sometimes right for a service you cannot provide. It is the wrong answer when the person is in immediate danger. Stabilize, stay with the emergency until responsibility transfers, and document. Abandonment is its own ethical failure.\n\nBefore the quiz: A client on day two without alcohol is seeing bugs on the wall and does not know the date. Is your first thought schizophrenia, or alcohol withdrawal delirium? What do you do in the next hour?\n"
+  },
+  {
+    "id": "11",
+    "order": 11,
+    "domain": "2",
+    "minutes": 18,
+    "title": "Interviewing and motivational interviewing",
+    "summary": "OARS, change talk, the righting reflex, and how this differs from a lecture.",
+    "remember": [
+      "OARS: open questions, affirmations, reflections, summaries.",
+      "The spirit of MI is partnership, acceptance, compassion, and evocation.",
+      "Change talk is the client's own language toward change. Sustain talk argues for staying the same.",
+      "The righting reflex is the urge to correct. It often produces more sustain talk.",
+      "MI is a counseling method. It is not a trick for forcing the program's goal."
+    ],
+    "sources": [
+      {
+        "label": "TIP 35, Enhancing Motivation for Change",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571071/"
+      },
+      {
+        "label": "TAP 21, Clinical Evaluation, pp. 37–52",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Domain II opens with how you talk. A good history is not an interrogation, and a motivational conversation is not a speech about consequences the client already knows. TAP 21's clinical evaluation dimension expects you to engage the person while you gather information. TIP 35 is the free SAMHSA text that walks through motivational work in substance use treatment.\n\n## OARS, the basic moves\n\nOpen questions cannot be answered with a tidy yes or no. \"What do mornings look like after you drink?\" beats \"Do you have a problem?\" You will still need some closed questions for facts such as dose and last use. Lead with open ones.\n\nAffirmations notice real strength or effort. \"You came today even though you expected a lecture\" is an affirmation. \"You're a smart guy, you should know better\" is not.\n\nReflections are statements, not questions, that guess at meaning. A simple reflection repeats content. A complex reflection adds the feeling or the conflict underneath. \"Part of you is scared of quitting, and part of you is scared of another blackout.\" If you put a question mark on the end, you turned it back into a question.\n\nSummaries collect change talk and the facts so the client can hear their own story organized. They are useful at the end of an assessment section and before you ask permission to give information.\n\n## Spirit, and the righting reflex\n\nThe spirit of motivational interviewing is often taught as partnership, acceptance, compassion, and evocation. You are beside the person, not above them. Acceptance includes accurate empathy, respect for autonomy, and an affirmation of worth. It does not mean you approve of every behavior. Evocation means the reasons for change should come from the client. If you supply all the reasons, they will often supply all the objections.\n\nThat objection pattern has a name. The righting reflex is your impulse to set the person straight. It feels like helping. In practice it recruits sustain talk: \"Yes, but I only drink beer.\" Discord is the strain in the relationship when the person feels pushed. Older MI writing called a lot of this \"resistance\" and told you to roll with it. Current language asks you to listen for sustain talk and for discord, and to respond to each differently. Reflect, do not debate.\n\n## Change talk\n\nDARN CAT is the memory aid. Desire, ability, reasons, and need are preparatory. Commitment, activation, and taking steps are stronger. When you hear change talk, reflect it. Do not rush past it to the next form field. When you hear only sustain talk, a short reflection plus an open question about the other side of the conflict is more useful than a counterargument.\n\nDecisional balance, the good things and the less-good things about using, can help a person who is stuck in the middle. Used too early with someone who has no interest in change, a heavy list of \"bads\" can feel like a trap. Ask permission before you offer information. \"Would it be useful if I shared what we usually see with this drinking pattern?\" beats a monologue.\n\nDeveloping discrepancy means helping the person see the gap between the life they want and the life the drug is producing. You hold up their values, not your lecture. Supporting self-efficacy means you talk as if change is possible for this person, and you notice evidence that it is.\n\n> **Exam trap.** Confrontation still has a place as a clear, respectful statement of facts. A hostile confrontation that labels the client is not motivational interviewing, and it is a common wrong answer. So is agreeing that a dangerous pattern is \"not a big deal\" in the name of rapport.\n\nBefore the quiz: The client says, \"I know my wife hates the drinking, but it is the only way I sleep.\" Write one complex reflection. Do not write a speech.\n"
+  },
+  {
+    "id": "12",
+    "order": 12,
+    "domain": "2",
+    "minutes": 17,
+    "title": "Screening and assessment instruments",
+    "summary": "What CAGE, AUDIT, DAST, ASI, SASSI, and ACE are for, and what they are not.",
+    "remember": [
+      "A screen is a net. A positive screen means assess further. It is not a diagnosis.",
+      "CAGE is four yes-no questions. Two or more yes answers suggest a closer look for alcohol.",
+      "AUDIT is a WHO alcohol screen with more detail than CAGE. DAST screens drug problems.",
+      "The ASI covers seven life areas. It is an assessment aid, not a diagnosis and not the ASAM placement criteria.",
+      "SASSI includes items that are not obviously about drugs. It is a proprietary instrument."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Clinical Evaluation, pp. 37–52",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "SAMHSA SBIRT",
+        "url": "https://www.samhsa.gov/sbirt"
+      },
+      {
+        "label": "TIP 35",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571071/"
+      }
+    ],
+    "body": "Instruments save time and they create false confidence. Domain II wants you to know what each tool is for, who it was built for, and what a score does not mean.\n\n## Screens you should be able to describe\n\nCAGE is four questions about alcohol: felt you should Cut down, been Annoyed by criticism of your drinking, felt Guilty, and had an Eye-opener in the morning. Two or more yes answers are a common flag for further assessment. CAGE is short and it misses some people, especially people whose problem is more recent or less classic. CAGE-AID adds other drugs. CAGE is a weak screen for how much someone drank this week. It is not a diagnosis.\n\nAUDIT, from the World Health Organization, is a longer alcohol screen that asks about amount, frequency, and harm. AUDIT-C is the short consumption version. Scores fall into zones that suggest education, brief intervention, or referral. Learn the idea of zones. Do not memorize a cutoff from a paid prep book and treat it as universal. Programs set thresholds.\n\nDAST (Drug Abuse Screening Test), often the 10-item form, screens problems related to drugs other than alcohol. MAST is an older, longer Michigan alcohol screen. You may see the name. You rarely need the item text.\n\nSBIRT is a process, not a form: Screening, Brief Intervention, and Referral to Treatment. A brief intervention can be a few minutes of feedback and a conversation about change. It is appropriate for risky use found in a clinic or emergency department. It is not a full treatment plan for a severe disorder.\n\n## Assessment instruments\n\nThe Addiction Severity Index (ASI) is a semi-structured interview across seven areas: medical, employment and support, alcohol, drugs, legal, family and social, and psychiatric. It produces severity ratings and composite scores. It does not, by itself, give a DSM diagnosis, and it is not the ASAM Criteria. The similar names are an exam trap. ASI describes problems across life areas so treatment can match them. ASAM is a placement framework you will study in its own lesson.\n\nSASSI (Substance Abuse Subtle Screening Inventory) mixes obvious items with subtle ones that do not look like drug questions, which makes it harder to fake. It is proprietary. You do not invent SASSI items in a session from memory. A result is a probability statement that the person matches a criterion group, not a diagnosis and not a moral verdict.\n\nThe ACE questionnaire counts categories of adverse childhood experience. It is a risk and trauma-exposure screen. A high score is a reason to be careful and curious. It is not a placement level and not a trauma diagnosis.\n\nCIWA-Ar and COWS, from the drug lessons, measure withdrawal right now. Putting them in the same list as AUDIT is a category error. Withdrawal scales answer \"how sick is this person today?\" Diagnostic criteria answer \"does this pattern meet a disorder over the past year?\"\n\n## How to use a number\n\nSensitivity is how often a test catches people who truly have the condition. Specificity is how often it correctly clears people who do not. A sensitive screen will have false positives. That is acceptable if the next step is a real assessment rather than a label. No instrument replaces a clinical interview, a mental status picture, collateral information when you have permission, and drug testing when it is indicated. Self-report is valuable and incomplete. People minimize, and sometimes they over-report because they are scared or because someone told them to.\n\nGive instruments in the person's language, at a reading level they can manage, and in a private space. A CAGE shouted across a waiting room is not a screen. It is a boundary violation.\n\n> **Exam trap.** If the question says the counselor \"relied only on the client's self-report,\" the better assessment answer almost always includes collateral sources, records, or testing when those are available and permitted. The candidate-guide sample set makes this point.\n\nBefore the quiz: In one sentence each, say what CAGE, ASI, and CIWA-Ar decide, and what they do not decide.\n"
+  },
+  {
+    "id": "13",
+    "order": 13,
+    "domain": "2",
+    "minutes": 16,
+    "title": "Drug and alcohol testing",
+    "summary": "What a positive test means, windows, and how samples get challenged.",
+    "remember": [
+      "A positive drug test is not a diagnosis and not proof of impairment at this moment, except a breath or blood alcohol that reflects current alcohol.",
+      "Screen first, confirm positives with a lab method such as GC/MS or LC/MS before you make a high-stakes decision.",
+      "Urine is the common specimen. Cannabis can stay positive for weeks in daily users. Cocaine and many opioids are a few days.",
+      "Temperature, creatinine, pH, and specific gravity help catch diluted or substituted urine.",
+      "Methadone or buprenorphine may be a prescribed medicine. Ask before you call it use."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Clinical Evaluation, pp. 37–52",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "NIDA drug testing overview",
+        "url": "https://nida.nih.gov/research-topics/drug-testing"
+      }
+    ],
+    "body": "Testing is a tool inside assessment and inside treatment monitoring. It is not a lie detector and it is not a counseling relationship. Domain II expects you to know what each specimen can and cannot say, and how a sample is protected.\n\n## What you are actually measuring\n\nMost programs use urine immunoassay screens. A screen is a quick yes-or-maybe. Confirmation with gas chromatography/mass spectrometry or liquid chromatography/mass spectrometry is the specific test. For anything that will change a court case, a job, or a discharge, an unconfirmed screen is a weak foundation. Poppy seeds, some antidepressants, and other medicines have caused false positive screens for opioids or amphetamines. Confirmation sorts many of those out.\n\nA positive urine test says a drug or metabolite was present above a cutoff sometime inside the detection window. It does not say the person is high right now. It does not say how much they used. It does not diagnose a disorder. A negative test does not prove abstinence. The drug may have left, the cutoff may be high, or the sample may have been diluted.\n\nBreath alcohol and blood alcohol speak to alcohol in the body now. Urine alcohol is less useful for \"are they intoxicated this hour.\" Ethyl glucuronide (EtG) is a urine metabolite that can show alcohol use after the alcohol itself is gone. It is sensitive. Incidental exposures get debated. Do not treat a faint EtG as if you watched the person drink unless your lab and medical director stand behind the interpretation.\n\n## Windows, in round numbers\n\nThese are typical urine windows, not promises. Labs and dose change them.\n\n- Alcohol itself: hours. EtG: often a few days.\n- Cocaine metabolite: about 2 to 4 days.\n- Amphetamines and many short-acting opioids: about 1 to 3 days. Methadone can be longer.\n- Benzodiazepines: a few days for short-acting drugs, and longer, sometimes a week or more, for drugs such as diazepam.\n- Cannabis: a couple of days after a single use, and weeks in a daily heavy user.\n- PCP: often about a week, sometimes longer.\n\nHair can reflect a longer history, on the order of months, and is poor for detecting use in the last few days. Saliva is better for recent use. Blood is current and invasive. Pick the specimen that matches the question you are asking.\n\n## Collection and honesty\n\nA defensible urine collection includes a private but controlled setting when observation is required by policy, a temperature read immediately (body-temperature range), and checks of creatinine, specific gravity, and pH. Very watery urine with low creatinine suggests dilution. Substitution and adulteration (bleach, nitrites, and other additives) are real. Chain of custody means every handoff of the sample is documented. A broken chain makes the result hard to defend.\n\nConsent and purpose belong in the conversation. Testing to punish, testing without a clinical or legal reason, and surprise testing that your informed consent never mentioned will poison the alliance and may break rules. Testing as a agreed-on recovery tool, discussed in the plan, is different. Share results with the client. A surprise confrontation based on a screen you have not confirmed is how counselors create both false accusations and real grievances.\n\n> **Exam trap.** Therapeutic medications are supposed to be positive for their class if the panel looks for them. Buprenorphine will not always show up on an \"opiate\" panel that only detects morphine-like metabolites. Know what your panel includes before you accuse someone of skipping their medicine or of using heroin.\n\nBefore the quiz: A daily cannabis user has been abstinent for 12 days and the urine is still positive for THC. What can you say, and what can you not say?\n"
+  },
+  {
+    "id": "14",
+    "order": 14,
+    "domain": "2",
+    "minutes": 18,
+    "title": "DSM-5-TR substance use disorder criteria",
+    "summary": "The 11-symptom idea, severity, remission, and what changed when abuse and dependence were combined.",
+    "remember": [
+      "One disorder per substance class, with mild (2–3), moderate (4–5), and severe (6 or more) symptom counts.",
+      "The time frame for the current disorder is 12 months.",
+      "Tolerance and withdrawal are two criteria. They are not required, and they are not enough by themselves.",
+      "Craving was added in DSM-5. Recurrent legal problems were removed as a criterion.",
+      "Early remission is at least 3 months and under 12, except that craving can still occur. Sustained remission is 12 months or more."
+    ],
+    "sources": [
+      {
+        "label": "APA DSM overview",
+        "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
+      },
+      {
+        "label": "TAP 21, Application to Practice, pp. 19–26",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "The candidate guide tells you to use established diagnostic criteria, and it names the DSM. The criteria text itself is copyrighted. This lesson teaches the structure in original words so you can think with it. When you diagnose for a real chart, use the current manual, not this paraphrase.\n\nTexas allows an LCDC to diagnose substance use disorders. That permission is not a reason to diagnose from a hunch. It is a reason to know the framework cold.\n\n## One disorder, a symptom count, a severity\n\nFor each substance class, the manual describes a substance use disorder. The older split between abuse and dependence is gone. There are 11 symptoms. They cluster, in teaching terms, into four groups:\n\nImpaired control\n\n- Taking more, or using longer, than the person meant to.\n- Wanting to cut down or stop, and not managing it.\n- Spending a lot of time getting the substance, using it, or recovering.\n- Craving, a strong want that is hard to think about anything else through.\n\nSocial impairment\n\n- Failing at major roles at work, school, or home because of use.\n- Keeping on using even though it is causing or worsening social or relationship problems.\n- Giving up or cutting back important activities because of use.\n\nRisky use\n\n- Using in situations that are physically hazardous.\n- Using even though the person knows it is causing or worsening a physical or psychological problem.\n\nPharmacology\n\n- Tolerance: needing more for the same effect, or getting less effect from the same amount.\n- Withdrawal: the characteristic syndrome, or using a related substance to relieve or avoid it.\n\nCount symptoms that occurred within a 12-month period. Two or three is mild, four or five is moderate, six or more is severe. Tolerance and withdrawal are not required for the diagnosis. A person can have a severe disorder without having been through withdrawal. A person on a prescribed opioid for pain can show tolerance and withdrawal and still not meet a use disorder if the other symptoms are absent. Read the whole pattern. Do not stop at the pharmacology pair.\n\nIntoxication and withdrawal are separate diagnoses from the use disorder. A person can be in withdrawal today and also meet a use disorder. A person can be intoxicated and not meet a use disorder. Substance-induced mood, anxiety, or psychotic pictures are also separate from independent mental disorders. Timing is the clue: did the psychiatric syndrome start during heavy use or withdrawal, and did it continue after a sustained period of abstinence?\n\n## Remission and specifiers you will see in charts\n\nEarly remission means the person no longer meets the symptoms, except that craving may remain, for at least three months and less than twelve. Sustained remission is twelve months or longer, again with craving allowed. \"In a controlled environment\" notes that access was restricted, as in jail or a residential setting, so the remission is harder to interpret. \"On maintenance therapy\" notes medicines such as methadone or buprenorphine. Maintenance is not a secret relapse. It is a specifier.\n\nGambling disorder sits in the same DSM chapter as the substance disorders. Other behaviors people call addictions, such as sex or shopping, are not substance use disorders and are not automatically in that chapter. Do not stretch the 11 symptoms onto a behavior the manual does not place there, and do not ignore gambling when the story is clearly about it. If gambling is the only problem and there is no substance use, check your Texas scope before you treat it as chemical dependency counseling.\n\n## How this shows up on items\n\nItems rarely ask you to recite all 11. They give you a story and ask whether the picture is mild or severe, whether tolerance alone is a diagnosis, or whether a legal problem by itself meets criteria. Legal trouble was removed as a criterion because it depended on who got arrested. Hazardous use, role failure, and relationship harm are still criteria. An arrest can be evidence of hazardous use. The arrest itself is not the symptom.\n\nSpecify the substance. \"Substance use disorder\" with no substance is incomplete when you know the person only drinks. If they use three classes heavily, they may have three disorders. Polysubstance is a description. It is not a shortcut that replaces the classes.\n\n> **Exam trap.** Craving can continue in remission. A client who says \"I still want it every Friday\" is not automatically out of remission. Ask about the other symptoms and about the time frame.\n\nBefore the quiz: A woman has tolerance and drinks every day, keeps her job, has no withdrawal, and has no other problems she or anyone else can name. How many of the teaching symptoms do you actually have, and is that a disorder?\n"
+  },
+  {
+    "id": "15",
+    "order": 15,
+    "domain": "2",
+    "minutes": 16,
+    "title": "The biopsychosocial history and what to do today",
+    "summary": "What a full history covers, collateral information, and how you sort emergencies from everything else.",
+    "remember": [
+      "Biological, psychological, and social information all belong in the first assessment. One of them is not the 'real' history.",
+      "Collateral information needs consent, except when a safety exception applies.",
+      "Mental status is your observation today: appearance, speech, mood, thought, perception, cognition, insight, and judgment.",
+      "Immediate needs outrank a beautiful treatment plan. Withdrawal danger, suicide, violence, and pregnancy come first.",
+      "Strengths belong in the write-up. A problem list alone is an incomplete assessment."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Clinical Evaluation, pp. 37–52",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TIP 42",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571024/"
+      }
+    ],
+    "body": "Screening tells you to look closer. The biopsychosocial history is the look. TAP 21 treats clinical evaluation as engagement plus information plus a judgment about what the person needs now and next. Domain II splits those jobs across several tasks. This lesson is the history itself and the decision about immediate needs.\n\n## Three kinds of facts\n\nBiological: substances used, amounts, routes, last use, periods of abstinence, prior withdrawals and seizures, overdoses, current medicines, allergies, pregnancy, pain, sleep, appetite, infectious disease risk, and diagnoses a physician has already made. This is where the drug lessons earn their keep. A history that says \"drinks socially\" without quantity, frequency, and last drink is not finished.\n\nPsychological: mood, anxiety, trauma exposure at the level the person is willing to share, suicidal and homicidal thoughts, hallucinations, previous treatment, what has helped, and stage of change. You are describing, not labeling past your competence. A mental status exam is the snapshot of this hour. Note appearance, behavior, speech, mood and affect, thought process and content, perception, orientation and memory, insight, and judgment. \"Insight is good because he came to treatment\" is lazy. Insight is whether he connects the DUI, the job warning, and the drinking.\n\nSocial: housing, money, work or school, legal status, probation requirements, who they live with, parenting, culture, language, spirituality if they raise it, and who supports them. A person leaving jail on Friday into a house where everyone uses does not have the same plan as a person going home to a partner in recovery. Ask. Do not assume the family is either the problem or the solution.\n\n## Collateral, with permission\n\nEmployers, spouses, probation officers, and prior programs know things the client will skip. 42 CFR Part 2 and basic ethics say you do not call them because you are curious. You need a valid consent, or a safety exception you can defend. When you do have permission, collateral information is part of a competent assessment. The candidate-guide sample items treat \"gather information from collateral sources\" as a central assessment task, and they treat sole reliance on self-report as the weaker choice.\n\nCompare stories without humiliating the client. If the spouse says there are morning drinks and the client says there are not, you have a discrepancy to explore, not a winner to announce.\n\n## Immediate needs versus the rest of the plan\n\nBefore you write goals about meetings and journals, decide whether something can hurt the person before the next appointment.\n\n- Dangerous withdrawal, as in the alcohol and sedative lesson.\n- Overdose risk tonight, including using alone after a period of abstinence when tolerance is down.\n- Suicide or violence, with plan, means, and intent. Ask directly. Asking does not plant the idea.\n- Pregnancy.\n- Psychosis or delirium that makes outpatient counseling unsafe.\n- No safe place to sleep, if that will send them straight back to use or to violence.\n- A medical emergency: chest pain, vomiting blood, fever with an injection-site infection, confusion with possible Wernicke.\n\nThose needs set the level of care. The next lesson is the ASAM framework for that decision. A beautiful group schedule for a person who is in delirium tremens is not good clinical evaluation. It is a missed emergency.\n\nStrengths close the loop. TAP 21 and every modern TIP want them written down: a job they want to keep, a child, a previous month of abstinence, a sense of humor, a sibling who will drive them. Goals that use a strength work better than goals that only scold a deficit.\n\n> **Exam trap.** Orientation, intake, screening, and assessment are neighbors, not synonyms. Orientation explains the program. Intake completes entry paperwork and eligibility. Screening detects possible problems. Assessment builds the picture that drives the plan. An item that describes handing out rules and a grievance form is orientation, even if it happens on day one.\n\nBefore the quiz: List four facts you must have before you let a heavily drinking client leave your office for the weekend, and one strength you would still ask about.\n"
+  },
+  {
+    "id": "16",
+    "order": 16,
+    "domain": "2",
+    "minutes": 18,
+    "title": "ASAM Criteria and levels of care",
+    "summary": "The six dimensions from the edition the candidate guide cites, and how levels of care differ.",
+    "remember": [
+      "The candidate guide cites the 2013 ASAM Criteria. Learn those six dimensions.",
+      "Dimension 1 is withdrawal risk. Dimension 4 is readiness. Dimension 6 is the recovery environment.",
+      "Level 1 is outpatient. Level 2.1 is intensive outpatient. Level 2.5 is partial hospitalization. Levels 3 are residential. Level 4 is medically managed inpatient.",
+      "Placement follows the worst dimension that needs a higher level, not the client's preference alone and not the empty bed.",
+      "ASI and ASAM are different tools. Similar letters, different jobs."
+    ],
+    "sources": [
+      {
+        "label": "About the ASAM Criteria",
+        "url": "https://www.asam.org/asam-criteria/about-the-asam-criteria"
+      },
+      {
+        "label": "TAP 21, Clinical Evaluation and Treatment Planning, pp. 37–66",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "After the history, you recommend a level of care. The framework the IC&RC reference list names is *The ASAM Criteria*, David Mee-Lee, 2013. A fourth edition came out in 2023 and renames some pieces. This lesson teaches the 2013 six dimensions and levels, because that is the edition on the candidate-guide reference list. If your agency has moved to the fourth edition, learn both vocabularies and do not mix them inside one chart.\n\nThe criteria manual is a paid book. What follows is the public structure counselors are expected to know, not a copy of the decision rules or the rating scales.\n\n## Six dimensions\n\n1. Acute intoxication and withdrawal potential. Is this person about to seize, overdose, or go into delirium? This dimension alone can require a medical setting no matter how motivated they are.\n2. Biomedical conditions. Liver failure, pregnancy, infection, pain, diabetes, anything a hospital or physician needs to manage alongside the substance problem.\n3. Emotional, behavioral, or cognitive conditions. Depression, psychosis, cognitive limits, violence. How much will these interfere with treatment, and how much monitoring do they need?\n4. Readiness to change. Stage of change, how much the person sees the problem, and whether they will engage at the level you recommend. Low readiness does not automatically mean \"no treatment.\" It may mean a different approach, such as motivational work in a safer setting.\n5. Relapse, continued use, or continued problem potential. How likely is a quick return to use, and how bad would that be? This is history plus cues plus coping skills, not a character judgment.\n6. Recovery environment. Housing, family use, abuse in the home, transportation, legal pressure, and whether the place they will sleep supports or destroys the plan.\n\nYou consider all six. The dimension with the highest need often drives the placement. A highly motivated person in a stable home who is in severe alcohol withdrawal still needs a medical withdrawal setting. A person with no withdrawal, mild symptoms, and a safe home may do well in outpatient care. Putting everyone in the same 28-day bed is not criteria-based placement.\n\n## Levels, in the 2013 numbering\n\n- 0.5 Early intervention, for risky use that does not meet a disorder, often a brief intervention.\n- 1 Outpatient, usually under nine hours a week.\n- 2.1 Intensive outpatient, typically nine or more hours a week.\n- 2.5 Partial hospitalization, a full day program without sleeping there.\n- 3.1 Clinically managed low-intensity residential, a supportive living setting with some clinical service.\n- 3.3 and 3.5 are higher-intensity residential levels. 3.5 is the clinically managed high-intensity residential level people often mean by \"residential rehab.\"\n- 3.7 Medically monitored intensive inpatient, nursing and medical coverage on site, not a full hospital.\n- 4 Medically managed intensive inpatient, hospital level, for severe withdrawal or acute biomedical or psychiatric need.\n\nWithdrawal management is described at matching intensities, from ambulatory to hospital. Opioid treatment programs are a specific setting for methadone and related care. They are not the same thing as \"any clinic that talks about opioids.\"\n\n## How items test this\n\nThe story gives you one or two dimensions and asks where the person belongs, or what you should do next. Read for danger first (dimensions 1, 2, and 3), then for whether the environment will hold the plan (dimension 6), then for readiness (dimension 4). \"The client refuses anything but outpatient\" is important and is not, by itself, a reason to agree to an unsafe level. You document the recommendation, the refusal, and the harm-reduction or alternative plan you could ethically offer. You do not pretend a weekly group is detox.\n\nA move down in level is a clinical decision too. People who have stabilized do not need to stay at Level 4 because the bed is paid for. Discharge planning starts at admission, which is a Domain III skill built on this placement.\n\n> **Exam trap.** Choosing a level because it is what the program has open, or because the probation officer demanded it, is not the criteria. The officer's mandate is a dimension 6 and dimension 4 fact. The withdrawal risk is still dimension 1. Both go in the note. One of them does not erase the other.\n\nBefore the quiz: A client had a withdrawal seizure last month, drank this morning, lives with a partner who sells pills, and says, \"I will do outpatient if you make it quick.\" Which dimensions worry you most?\n"
+  },
+  {
+    "id": "17",
+    "order": 17,
+    "domain": "3",
+    "minutes": 16,
+    "title": "Rapport, language, and how people learn",
+    "summary": "The counseling conditions that let everything else work, and person-first language.",
+    "remember": [
+      "Rogers' core conditions are empathy, genuineness, and unconditional positive regard.",
+      "Rapport is built by accurate listening, reliability, and respect. It is not built by sharing your own using story.",
+      "Person-first language describes a person with a disorder. Follow the client's own recovery language when they have a preference.",
+      "Match education to the person's learning style and reading level. A packet they cannot read is not education.",
+      "Early sessions prioritize safety and engagement over a full confession."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Counseling, pp. 99–130",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TIP 59, cultural competence",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK248428/"
+      }
+    ],
+    "body": "Domain III is the largest share of the exam, and it starts where the client decides whether to come back. Techniques fail in a relationship that feels shaming or fake. TAP 21's counseling dimension spends real space on attending, empathy, and respect before it gets to any model with a brand name.\n\n## What rapport actually is\n\nCarl Rogers described three conditions that still show up on items: accurate empathy (you understand their frame, and they can tell), genuineness (you are not performing a counselor character), and unconditional positive regard (you hold their worth steady even when you do not approve of the behavior). None of these require you to agree that the drinking is fine.\n\nPractical signs of rapport: you are on time, you explain what you are doing, you remember what they said last week, you notice when your question lands wrong, and you repair it. Body language that helps is an open posture, eye contact that fits the person's culture, and a voice that is calm rather than urgent. SOLER is a classroom memory aid some programs use: sit squarely, open posture, lean in slightly, eye contact, relax. Use it as a reminder, not as a script that ignores culture. In some families, steady eye contact is respect. In others it is a challenge.\n\nThe first sessions have a job: safety, a clear contract, and enough alliance that assessment can happen. Extracting every secret on day one is not rapport. It is pressure. A client who minimizes early is showing you their stage of change and their trust level. Note it. Do not punish it.\n\n## Language\n\nPerson-centered language puts the person before the disorder: a person with an alcohol use disorder, a person who injects drugs. Words like \"addict,\" \"abuser,\" and \"dirty urine\" carry contempt even when the speaker does not mean it. \"Positive urine drug screen\" and \"return to use\" are cleaner. Many people in recovery call themselves addicts or alcoholics inside 12-step rooms. That is their language. You can ask what they prefer. You do not correct a client out of their own identity, and you do not put stigmatizing labels in the chart because the client used them once in group.\n\nNonverbal communication can contradict a perfect sentence. A sigh, a glance at the clock, or a smirk while they describe a relapse is a message. Clients believe the nonverbal one.\n\n## Learning styles and education\n\nClient education is its own TAP 21 dimension, and it fails when you hand everyone the same packet. Some people learn by hearing, some by seeing a diagram, some by doing a rehearsal. Reading level varies. Shame about reading is common and hidden. Ask, \"How do you like to take in new information?\" and watch whether homework comes back blank. Match the channel. Check understanding by asking them to say the idea back, not by asking \"Does that make sense?\" which almost always gets a yes.\n\nCultural humility belongs in rapport, not in a separate month. You will not know every custom. You can ask, you can admit you do not know, and you can avoid assuming that a family, a faith, or a community is the problem or the cure. TIP 59 is the long version. The short version is curiosity without stereotyping.\n\n> **Exam trap.** Self-disclosure of your own recovery can help a specific client at a specific moment. It is a poor default. If the story shifts the focus onto you, soothes your anxiety, or asks the client to take care of you, it is not a counseling skill. The ethics lesson will be stricter. The rapport lesson is simply: the session is about their life.\n\nBefore the quiz: Rewrite \"This addict had a dirty drop and is in denial\" into chart language that a client could read without being insulted, and that a colleague could still use.\n"
+  },
+  {
+    "id": "18",
+    "order": 18,
+    "domain": "3",
+    "minutes": 17,
+    "title": "Treatment plans that can be followed",
+    "summary": "Problems, goals, measurable objectives, interventions, and the client's signature.",
+    "remember": [
+      "A plan connects an assessed problem to a goal, a measurable objective, and a service you will actually deliver.",
+      "Objectives are observable. 'Feel better' and 'gain insight' are not objectives until you say what will be seen.",
+      "The client helps build the plan and signs it. A plan written about them, without them, is a weaker plan and often a compliance problem.",
+      "Life-threatening problems come first. Journaling is not the intervention for active withdrawal.",
+      "Plans are updated when the person changes. A stale plan is a documentation and a clinical problem."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Treatment Planning, pp. 53–66",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Treatment planning is a practice dimension of its own in TAP 21, and it is one of the 12 core functions. The exam tests whether the plan is individual, measurable, and tied to the assessment. Vague hope is not a plan.\n\n## The chain\n\nStart from a problem you can defend with assessment facts. \"Alcohol use has led to two DUIs, morning shakes, and a final warning at work\" is a problem. \"Client is an alcoholic\" is a label.\n\nA goal is the broad outcome. \"Stop drinking and keep the job\" can be a goal. An objective is the step you can see and count, with a time frame. \"Attend three mutual-help meetings a week for the next 30 days and bring a signed slip\" is an objective. \"Understand his disease\" is not, unless you add how you will know. A worksheet completed, a teach-back in session, a list of personal warning signs: those can be seen.\n\nAn intervention is what the program or counselor will do: weekly individual counseling using relapse-prevention skills, a family session, a referral for medications, a breathalyzer protocol. Interventions name the service, not the client's homework only. If the only verbs in the plan are things the client must do, you have written a set of orders, not a treatment plan.\n\nSomeone is responsible for each piece, and there is a review date. The client participates and signs. Refusal to sign is documented, along with what you offered. In Texas intern practice, your supervisor signs assessments, plans, and discharge summaries. A plan you invented alone and filed unsigned is a supervision problem as well as a clinical one.\n\n## What makes an objective measurable\n\nSMART is the memory word: specific, measurable, achievable, relevant, time-bound. Exam items love an objective that fails this test. \"Improve self-esteem,\" \"engage in treatment,\" and \"develop coping skills\" need a second sentence. How many skill rehearsals, by when, observed by whom?\n\nRelevance means the objective answers the assessed problem. A client whose crisis is homelessness does not start with a goal about college applications, even if college is a fine long-term hope. Put the sequence in order. Stabilization, then skills, then longer hopes. The client still helps choose. A plan that ignores what they care about will sit in the chart while they sit out.\n\nIndividual means this person's pattern. Copying last week's plan because the diagnosis matches is a common program failure. If they use only on paydays, the objective should touch paydays. If the partner uses in the home, the plan should touch the environment, not only the insight.\n\n## Updating and priority\n\nReview the plan on a schedule and when something big happens: a lapse, a new charge, a pregnancy, a finished goal. Add the new problem. Retire the finished one. A plan that still says \"complete detox\" three months after detox is not a living plan.\n\nPriority is clinical. Active suicidal intent, dangerous withdrawal, and violence in the home outrank a goal about meeting attendance. You can hold both. You cannot pretend they are equal this week.\n\n> **Exam trap.** In the public candidate-guide stories, a weak plan fails because the goals are not observable and measurable. \"The client has too many problems\" and \"the client should not have signed\" are the distractors. Participation and a signature are good. Measurable objectives are the piece that is missing.\n\nBefore the quiz: Turn \"Client will learn relapse prevention and feel confident\" into one objective a supervisor could watch you measure in 30 days.\n"
+  },
+  {
+    "id": "19",
+    "order": 19,
+    "domain": "3",
+    "minutes": 18,
+    "title": "Counseling approaches used in addiction treatment",
+    "summary": "CBT, MI, 12-step facilitation, and how to pick a method you are actually trained to use.",
+    "remember": [
+      "No single counseling brand has won for every client. Match the method to the person and to your competence.",
+      "CBT links thoughts, feelings, and behavior, and it uses practice between sessions.",
+      "Twelve-step facilitation helps a client engage with a 12-step program. It is not the same as being their sponsor.",
+      "Project MATCH compared CBT, motivational enhancement, and twelve-step facilitation and did not crown one overall winner.",
+      "If you are not trained in a method, the ethical move is supervision or referral, not improvisation."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Counseling, pp. 99–130",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TIP 35",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571071/"
+      }
+    ],
+    "body": "Clients ask \"what kind of counseling is this?\" and exam items ask which method fits the moment. You need the shape of the common approaches and the humility to stay inside the ones you can actually do.\n\n## Methods you should be able to sketch\n\nCognitive behavioral therapy looks at the links among thoughts, feelings, and actions. A functional analysis asks what happened before the use, what the use did, and what it cost. Skills include refusing a drink, riding out a craving, and catching a thought such as \"I already slipped, so the day is ruined.\" Homework is part of the method. If there is no practice, it is a lecture about CBT.\n\nMotivational interviewing, from the earlier lesson, is the method for ambivalence. Motivational enhancement therapy is a brief, structured form of that stance. Use it when the person is not sure they want to change. Do not use a stack of worksheets as a substitute for listening.\n\nTwelve-step facilitation is a professional counseling approach that helps a client become an active participant in a 12-step fellowship. It emphasizes acceptance of the disorder, surrender of the effort to control the drug alone, and active involvement in meetings and sponsorship. You are the counselor, not the sponsor. You do not assign step work you are not trained to guide, and you do not tell a client that only this pathway counts. Project MATCH, a large trial, compared twelve-step facilitation, CBT, and motivational enhancement. Overall outcomes were similar. That result is the antidote to brand warfare. It is not an excuse to have no method at all.\n\nPerson-centered counseling supplies the empathy and regard the rapport lesson described. Reality therapy, from Glasser, stresses present choices and responsibility. WDEP is the memory aid: wants, doing, evaluation, planning. It shows up in older vignettes about a client who does not think the problem is serious. Rational emotive behavior therapy targets rigid beliefs (\"I must drink at this party or I cannot stand it\"). Contingency management rewards verified abstinence and is especially useful with stimulants. The Matrix model is a structured package often used for stimulant disorders. Family and group approaches have their own lessons.\n\n## How to choose\n\nAsk three questions. What does this person need this month: motivation, skills, recovery support, medication linkage, safety? What are they willing to try? What are you competent to deliver? A counselor who has read one chapter of a couples book is not a couples therapist. The ethical answer, which the candidate-guide sample items reward, is to treat the substance problem within your competence and refer the specialty problem. Continuing couples counseling because the client refuses a referral, when you are untrained, is the failure.\n\nEvidence-based does not mean \"the method I like.\" It means the method has research for a problem like this one, you can deliver it with fidelity, and you are watching whether this client is actually changing. If they are not, you change the plan. You do not blame them for being resistant and keep the same hour on repeat.\n\nPsychoeducation, skills practice, and referral to mutual help can sit beside any of these models. They are not lesser. For many clients they are the active ingredients.\n\n> **Exam trap.** \"Make the client do the steps with you every session\" is not twelve-step facilitation, and it can breach the boundary between counseling and sponsorship. \"Twelve-step programs have nothing to do with counseling\" is the opposite error. The better statement is that fellowship participation can complement counseling as ongoing support.\n\nBefore the quiz: A client wants to cut down, does not want abstinence, and argues with every piece of information. Which method fits the conversation this week, and which method would you be forcing?\n"
+  },
+  {
+    "id": "20",
+    "order": 20,
+    "domain": "3",
+    "minutes": 17,
+    "title": "Group counseling",
+    "summary": "Types of groups, what members do for each other, and the problems a leader must handle.",
+    "remember": [
+      "Psychoeducation, skills, process or therapy, and support groups are different designs. Do not run all of them the same way.",
+      "Universality, hope, cohesion, and interpersonal learning are reasons groups work.",
+      "You cannot promise confidentiality in a group. You can set a rule and explain that you cannot control other members.",
+      "Blocking, not shaming, is how you handle a member who attacks, monopolizes, or tells others what to do.",
+      "A person in acute withdrawal, active psychosis, or a violent state may not belong in this group today."
+    ],
+    "sources": [
+      {
+        "label": "TIP 41, Group Therapy",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK64223/"
+      },
+      {
+        "label": "TAP 21, Counseling, pp. 99–130",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "A large share of substance use treatment happens in groups. TIP 41 is the free manual. The exam wants the type of group, the leader's job, and the limits of confidentiality.\n\n## Types\n\nPsychoeducational groups teach: effects of alcohol, overdose prevention, sleep, refusal skills. The leader is more of a teacher. Interaction still matters, because a lecture with no checks for understanding is a poor group.\n\nSkills groups practice. Members rehearse a refusal or a craving plan and get feedback. The leader keeps the practice concrete.\n\nCounseling or process groups use the relationships in the room. Members learn by noticing how they talk to each other, not only by talking about last weekend's use. These groups need a leader who can manage emotion. They are a poor place for a brand-new, still-intoxicated member.\n\nSupport groups, including peer-led mutual-help meetings, are not the same as counselor-led therapy groups. You may encourage attendance. You do not run an AA meeting and call it group therapy, and you do not diagnose people at an open meeting.\n\nFamily groups and multifamily education have their own purpose: information and support for people affected by someone else's use. They are not a substitute for safety planning when there is violence.\n\nClosed groups keep the same members. Open groups take new members as others leave. Open groups need a way to fold a newcomer in without restarting from zero every Monday. Curriculum-driven groups follow a sequence. Process groups follow the themes that arise, inside a clear contract.\n\n## Why groups help\n\nIrvin Yalom's therapeutic factors are the standard teaching list. You do not need all of them by heart. You need the ones items use. Universality: \"I am not the only one.\" Instillation of hope: seeing someone further along. Cohesiveness: the group matters to its members. Altruism: helping someone else is itself useful. Interpersonal learning: finding out how your style lands. Catharsis: feeling and saying something that was stuck. Imparting information: the educational piece. Corrective experience: being treated differently than the family treated you.\n\nThese factors are why a silent leader who only lectures, and a leader who lets the loudest member run the room, both waste the group.\n\n## The leader's real tasks\n\nSet norms early: attendance, no substances on site, no side conversations that split the group, no romance between members, and a confidentiality rule. Say plainly that you cannot guarantee what other members will repeat. That honesty is informed consent. Pretending group confidentiality is the same as individual confidentiality is a lie.\n\nWatch for monopolizing, scapegoating, rescuing, and subgrouping. Blocking is the skill of stopping a harmful interaction without humiliating the person. \"I am going to stop this. We do not name-call here. Sam, you can say what you felt, and we will let Dee answer.\" Confrontation in a group is specific and caring. \"You have said you want your kids back, and you have missed three groups\" is confrontation. \"You are a liar like every addict\" is an attack, and it teaches the room that the room is unsafe.\n\nScreen for fit. Acute psychosis, severe withdrawal, and current violence risk are reasons to see someone individually or in a medical setting instead. A member who attends only to sell drugs to the others is a safety problem, not a \"resistance\" problem.\n\n> **Exam trap.** Giving advice is the amateur group behavior. Members will do it to each other. Your job is often to slow that down and ask the person what they want, not to add your own advice on top.\n\nBefore the quiz: Two members start dating and telling each other \"what is said here stays here, including from the counselor.\" What two problems do you need to address?\n"
+  },
+  {
+    "id": "21",
+    "order": 21,
+    "domain": "3",
+    "minutes": 17,
+    "title": "Families, education, and pathways of recovery",
+    "summary": "How families adapt, what you may treat, and why one pathway is not the only pathway.",
+    "remember": [
+      "Family work is in scope when substance use is part of the problem. It is out of scope when the presenting problem does not include substance use.",
+      "Do not do couples counseling while violence is active. Safety planning and separate services come first.",
+      "Mutual-help groups complement counseling. They do not replace it, and counseling does not replace them.",
+      "Medications for opioid or alcohol use disorder are a valid pathway, not a lesser one.",
+      "Education is a core function: effects, overdose, HIV and hepatitis risk, and refusal skills."
+    ],
+    "sources": [
+      {
+        "label": "TIP 39, family therapy",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571081/"
+      },
+      {
+        "label": "TAP 21, Client, Family, and Community Education, pp. 131–140",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TIP 63",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535270/"
+      }
+    ],
+    "body": "Substance use rearranges a household. Education gives people language and safety skills. Recovery pathways are plural. Domain III tests all three, and Texas scope cuts across the family piece.\n\n## Families\n\nPeople close to the client often take over tasks, hide the problem, argue, or go numb. Those adaptations make sense as survival. They can also remove the ordinary consequences of use. The clinical move is to help the family shift toward support that does not cover for the drug, not to label them sick and dismiss them.\n\nOlder classrooms taught child roles: hero, scapegoat, lost child, mascot. If an item uses those words, understand them as a teaching metaphor about uneven roles. Do not write them into a child's chart as if you had diagnosed a personality. Al-Anon, Nar-Anon, and Alateen exist for family members. Offering them is a referral, not a requirement you can force.\n\nTIP 39 supports family involvement when it is safe and when substance use is part of why the family is in the room. Texas scope agrees, and it sets a boundary: an LCDC does not provide family counseling to people whose presenting problems do not include chemical dependency. A couple whose only request is help with in-laws, and who do not have a substance problem, is a referral to a qualified couples therapist. A couple whose fights are organized around drinking is inside the work, if you are competent to do it.\n\nActive violence changes the rule. Do not put a person and the partner who hurts them in a room to \"work on communication.\" You may increase the danger, including after they go home. See the person alone, ask about safety, and connect them with domestic-violence resources. Beliefs that the violence is \"just the alcohol\" are not a treatment plan.\n\n## Education\n\nClient, family, and community education is a TAP 21 dimension and a core function. People need accurate information about the drug they use, overdose recognition, naloxone, not mixing sedatives, infection risk, sleep, and what withdrawal will feel like. They also need skills, not only facts. A person who can recite the dangers of cocaine and cannot leave a using friend's apartment still needs a rehearsal.\n\nCheck health literacy. Use plain words. Invite questions. Education in a group is still education. It is not a substitute for an individual plan.\n\n## Many pathways\n\nSome people recover through a 12-step fellowship. Some use SMART Recovery, Women for Sobriety, LifeRing, Recovery Dharma, a faith community, or no group at all. Some use medications. Some need a combination that changes over the years. Natural recovery, without formal treatment, happens and is not an insult to counseling. Your job is to help this person find a pathway they will use, not to recruit them to yours.\n\nMedications for opioid use disorder and for alcohol use disorder are health care. Discouraging buprenorphine or methadone because \"you are not really sober\" contradicts the evidence and can get a person killed. You may describe what meetings in your town tend to say. You do not join the stigma. If a client on methadone wants fellowship support, help them find a meeting that will not shame the medicine.\n\nHarm reduction, including naloxone, safer-use education, and housing that does not require instant abstinence, keeps people alive long enough for further change. A program can have an abstinence goal and still teach overdose prevention. Those are not opposites.\n\n> **Exam trap.** Requiring a client to review every step assignment with you, or forbidding meetings until counseling is \"finished,\" are both poor answers. Fellowship and counseling can run at the same time. Each has a different job.\n\nBefore the quiz: A client on buprenorphine wants recovery support and is afraid of being told to stop the medicine. What do you offer, and what do you refuse to say?\n"
+  },
+  {
+    "id": "22",
+    "order": 22,
+    "domain": "3",
+    "minutes": 18,
+    "title": "Stages of change and relapse prevention",
+    "summary": "Match the conversation to the stage, and treat recurrence as a process you can see coming.",
+    "remember": [
+      "The stages are precontemplation, contemplation, preparation, action, maintenance, and recurrence.",
+      "A person who does not think there is a problem is in precontemplation, not preparation.",
+      "A lapse is a slip. A relapse is a return to the old pattern. The abstinence violation effect turns a slip into 'I already ruined it.",
+      "High-risk situations, seemingly irrelevant decisions, and lifestyle imbalance are Marlatt's teaching points.",
+      "HALT: hungry, angry, lonely, tired. It is a check, not a full plan."
+    ],
+    "sources": [
+      {
+        "label": "TIP 35",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK571071/"
+      },
+      {
+        "label": "TAP 21, Counseling, pp. 99–130",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Ambivalence is normal. Recurrence is common in a chronic disorder. Domain III rewards the counselor who matches the intervention to the stage and who treats a return to use as information, not as a moral collapse.\n\n## Stages of change\n\nProchaska and DiClemente's stages are the shared language:\n\n- Precontemplation: the person does not see a problem worth changing, or does not see change as possible. Awareness and a respectful relationship come before action plans.\n- Contemplation: they see reasons to change and reasons not to. They can sit here a long time. Motivational interviewing fits. A packed schedule of meetings may not.\n- Preparation: they intend to act soon and may have taken small steps. This is the time to make a specific plan.\n- Action: they are changing the behavior now. Skills, support, and environmental changes carry the weight.\n- Maintenance: the new pattern has held for months. The work is keeping it, and not getting careless.\n- Recurrence: a return to the old pattern. The useful response is to re-enter the cycle quickly, learn the setup, and plan the next action. It is not to declare the person back at zero as a person, even if the substance clock resets.\n\nMatch the tool to the stage. Skills training for someone in precontemplation feels like nagging. Consciousness-raising for someone in action feels like stalling. The candidate-guide sample item about a client who does not think their use is a problem is precontemplation. Memorize that pairing. It is the most common stage question.\n\n## Relapse as a process\n\nAlan Marlatt described relapse as a process, not a lightning bolt. High-risk situations include unpleasant feelings, conflict, and social pressure, and also celebrations. If the person has no coping response, self-efficacy drops and use becomes more likely. A lapse then triggers the abstinence violation effect: \"I blew it, so I might as well keep going.\" The counseling move after a lapse is to shrink that effect. \"You used for four hours after six weeks. What happened in the hour before, and what is the plan for tonight?\" Shame lectures make the effect worse.\n\nSeemingly irrelevant decisions are the small choices that walk the person toward the cue: the route home that passes the bar, the call to an old using friend \"just to be polite.\" Teach clients to spot them early. Lifestyle imbalance, all stress and no restoration, sets up the \"I deserve this\" thought.\n\nGorski and others described a buildup of warning signs: attitude shifts, dropping recovery routines, losing structure, isolating, then using. You do not need a copyrighted list. You need the idea that the return starts before the drink. A personal warning-sign list, written with the client, is a legitimate objective.\n\nHALT (hungry, angry, lonely, tired) is a useful doorway into those states. It is not a relapse prevention plan by itself. Urge surfing, calling someone, leaving the place, and playing the next day forward are skills. Refusal practice belongs here too. A sentence they have said out loud is easier to find at a party than a sentence they only agreed with in group.\n\n## Lapse, relapse, and the plan\n\nWrite the difference into the plan. A lapse can be followed by a same-day return to the plan. A relapse may need a level-of-care review. Neither one automatically means discharge, and neither one should be hidden. Programs that punish honesty teach people to lie. Programs that ignore repeated use teach people that the plan is decorative. The middle is a review: what failed, what level of care fits now, what the client is willing to change this week.\n\n> **Exam trap.** Precontemplation is not the same as contemplation, and contemplation is not action. If the stem says the person disagrees that there is a problem, do not pick \"they are getting ready to act\" just because they showed up. Showing up can be a court date.\n\nBefore the quiz: A client says, \"I am only here because my boss said to come. I do not have a drug problem.\" Name the stage, and name one counselor move that fits and one that does not.\n"
+  },
+  {
+    "id": "23",
+    "order": 23,
+    "domain": "3",
+    "minutes": 18,
+    "title": "Crisis, trauma, and specific populations",
+    "summary": "What to do in the first minutes of danger, and how needs change across populations.",
+    "remember": [
+      "In a crisis, safety and de-escalation come before insight. Stay until responsibility transfers.",
+      "Ask about suicide directly. Plan, means, and intent raise the response from a conversation to an emergency.",
+      "Trauma-informed care is safety, trustworthiness, choice, collaboration, and empowerment.",
+      "Do not process trauma in depth if you are not trained. Stabilize and refer.",
+      "Active domestic violence rules out couples counseling. Pregnancy plus opioid use disorder is a medical priority, not a reason to force withdrawal."
+    ],
+    "sources": [
+      {
+        "label": "TIP 57, trauma-informed care",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK207201/"
+      },
+      {
+        "label": "TIP 63",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535270/"
+      },
+      {
+        "label": "TAP 21, Counseling, pp. 99–130",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Crisis intervention is a core function. Trauma-informed care is the stance that keeps you from adding harm. Specific populations are not specialty trivia. They change what \"safe\" and \"effective\" mean. Domain III tests all of this with short emergencies and with clients whose situation the standard group does not fit.\n\n## Crisis\n\nA crisis is a failure of the person's usual coping in the face of a current event, or an immediate risk of harm. Your first tasks are to slow the situation, reduce stimulation, and find out whether someone is about to be hurt. Speak simply. Give choices that are real and small. Do not touch someone who is agitated unless safety absolutely requires a team that is trained to do that. Do not argue with delusions. Do not interpret childhood material while a person is suicidal.\n\nSuicide: ask directly whether they are thinking of killing themselves, whether they have a plan, whether they have the means, and whether they intend to act. Asking does not cause the act. A vague \"sometimes I wish I would not wake up,\" with no plan, still gets documented and followed. A plan plus means plus intent is an emergency. Do not leave the person alone. Transfer to emergency or crisis services and stay until that handoff is real. A promise to \"call me if it gets worse,\" offered to someone who is already in the act of leaving to use a method, is not a plan.\n\nHomicidal intent and child abuse have their own duties. Imminent danger to an identifiable person is widely treated as a reason confidentiality yields. Texas does not copy California's Tarasoff statute word for word. Do not invent a statute name on an item. Do know that you consult a supervisor, follow agency policy, and act to reduce immediate danger. Suspected abuse or neglect of a child, an older adult, or a person with a disability is a report, not a secret you keep in order to preserve rapport. Texas licensure rules also require you to report abuse, neglect, or exploitation by a licensee.\n\n## Trauma\n\nSAMHSA's trauma-informed principles are safety, trustworthiness and transparency, peer support, collaboration, empowerment, and attention to culture and gender. In the room that means: explain what you are doing, offer real choices, do not stand over people, do not force a trauma narrative, and do not use shame as a tool. TIP 57 is explicit that trauma reactions are common in this population and that providers can be harmed too.\n\nVicarious trauma, burnout, and compassion fatigue are counselor injuries. They show up as numbness, cynicism, intrusion of clients' stories, and sloppy boundaries. The remedy is supervision, a sustainable caseload, and a life outside the clinic, not a decision to \"just care less.\" Countertransference, the feelings the client pulls up in you, is data. Acted out, it becomes a boundary problem. Taken to supervision, it becomes a skill.\n\nIf the person needs trauma processing and you are not trained in it, say so, and refer. Pretending for the sake of the relationship is the mistake the ethics items punish.\n\n## Populations the blueprint names\n\nPregnancy: two patients. Alcohol is directly toxic to the fetus. Opioid use disorder in pregnancy is treated with methadone or buprenorphine by a medical team. Forcing withdrawal to satisfy a program philosophy is not the safe default. Prenatal care and overdose prevention matter more than a lecture.\n\nAdolescents: development, family, school, and confidentiality rules that are not identical to adult rules. A teen is not a small adult with the same homework.\n\nLGBTQ+ clients: minority stress is real, and substance use is higher in several studies. Use the name and pronouns the person uses. Do not assume orientation or gender. Do not make the person's identity the cause of the disorder. Lack of training is a reason to consult and, if needed, refer. It is not a reason to look startled and change the subject forever. The candidate-guide stories include this moment. The better counselor neither pretends expertise they lack nor abandons the client.\n\nJustice-involved clients: mandated treatment can still be useful. The limits on confidentiality, including what a court order or a consent actually covers, must be said out loud at the start. Coercion is a fact. Contempt is optional and harmful.\n\nHousing insecurity: a relapse-prevention plan that assumes a quiet bedroom is fiction. Coordinate housing help. Do not discharge someone to the street and call it personal responsibility.\n\nOlder adults: alcohol plus prescribed sedatives, falls, and grief. Younger-adult group norms can miss them.\n\n> **Exam trap.** De-escalation is not the same as getting to the bottom of the issue. If the stem says the person is shouting, threatening, or acutely intoxicated, the best next step is safety, not a family-of-origin interpretation.\n\nBefore the quiz: A client says, \"If I tell you I want to die, you will lock me up, so I will not tell you.\" How do you answer, in two sentences, without making a promise you cannot keep?\n"
+  },
+  {
+    "id": "24",
+    "order": 24,
+    "domain": "3",
+    "minutes": 17,
+    "title": "Referral, coordination, and ending well",
+    "summary": "When to refer, how a referral is finished, and how discharge is planned from the first week.",
+    "remember": [
+      "A referral includes linkage and follow-up. A phone number with no follow-up is an incomplete referral.",
+      "Refer when the need is outside your competence, the level of care is wrong, or the client is not benefiting.",
+      "Service coordination links the people who are involved, with consent, and keeps one plan instead of five.",
+      "Discharge planning starts at admission. It includes where the person will sleep, who they will see, and what happens if they lapse.",
+      "Ending is appropriate when goals are met, the client chooses to stop, or continuing would harm them. Abandonment is not an ending."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Referral, pp. 67–76, and Service Coordination, pp. 77–98",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TAP 21, Treatment Planning, pp. 53–66",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Referral and service coordination are separate practice dimensions in TAP 21, and they are separate core functions (referral, case management, consultation). The exam treats a sloppy handoff as a clinical error, not as paperwork.\n\n## When and how to refer\n\nRefer when the need is outside your scope or competence, when the level of care should change, when a medical or psychiatric condition needs another profession, or when the client asks for something you do not provide. Common examples: medications for opioid use disorder, prenatal care, a psychiatric evaluation, trauma treatment you are not trained to do, housing, legal aid, and mutual-help groups.\n\nA finished referral has four beats. You explain why, in language the person understands. You offer specific places, not \"go find a doctor.\" You get the consents the law requires before you share information. You follow up to see whether they got there and what happened. TAP 21 is explicit that referral includes advocacy and follow-up. Handing a list is the distractor on items. The best answer usually includes helping the person make the connection and checking back.\n\nWarm handoffs work better than cold ones. Sit with them while they call, or walk them to the partner agency when that is possible. Document the attempt, the consent, and the result, including a refusal. A refused referral is still documented. It is not the same as a referral you forgot.\n\n## Coordination\n\nService coordination, the case-management neighborhood, means the helpers are not working at cross purposes. Probation wants weekly proof. The physician wants observed dosing. The family wants the person home. The client wants to keep a job that conflicts with the group schedule. Your job is to build one plan that the client understands, with releases that match what you will actually share. Minimum necessary is the rule. A probation officer who is allowed to know attendance is not allowed to receive the whole therapy note unless the consent says so.\n\nConsultation is the conversation you have with a colleague or supervisor about a case, with identifying information limited. It is not gossip in the break room. It is also not supervision, which has an evaluative relationship and, for Texas interns, specific hour and sign-off rules. You consult when you are unsure. You do not wait until you are sure and wrong.\n\nMultidisciplinary teams work when someone is clearly responsible for the substance use plan and the client has a voice in the meeting. Talking about a client who is not present, without consent, because \"we are all helping professionals,\" is still a disclosure.\n\n## Discharge and termination\n\nDischarge planning starts at admission. On day one you are already asking where they might live, who will support them, and what continuing care could look like. Waiting until the last afternoon produces a sheet of meeting times and a wish.\n\nTermination is appropriate when the goals are met, when the client chooses to stop after you have discussed the risks, when they need a different level or a different provider, or when the relationship has become harmful and consultation agrees that ending is safer. Nonattendance gets outreach, not a silent close on day three, unless policy and the assessed risk say otherwise. A client who is threatening staff may need an immediate end plus a referral and a safety plan. That is not abandonment. Abandonment is disappearing, or closing a case because you are uncomfortable, with no bridge to the next help.\n\nAgainst-medical-advice departure is documented: what you recommended, what the risks are, what you offered anyway (naloxone, a follow-up call, a ride to the hospital), and the person's response. You do not lock the door. You do not pretend you agree that leaving detox on hour six is a fine plan.\n\nContinuing care can be step-down outpatient, recovery coaching, medications, mutual help, and a primary-care appointment. One of those, matched to the person, beats a generic \"go to 90 meetings\" if they have already said they will not go.\n\n> **Exam trap.** Consultation with your supervisor after a client discloses something outside your competence is a strong answer. Discharging them into a fog, and never calling when they leave the specialty unit, is the error. The handoff includes a plan for return.\n\nBefore the quiz: Name the four beats of a referral for a client who needs an evaluation for medications for alcohol use disorder, and the one beat people skip.\n"
+  },
+  {
+    "id": "25",
+    "order": 25,
+    "domain": "4",
+    "minutes": 18,
+    "title": "Ethics, boundaries, and scope",
+    "summary": "What NAADAC and Texas each require on relationships, competence, and impaired practice.",
+    "remember": [
+      "NAADAC prohibits sexual or romantic relationships with current and former clients, with no waiting period.",
+      "Texas §562.23 forbids sexual, personal, or business relationships with a client or their immediate family for at least two years after services end, and it includes other clients of your employer.",
+      "The stricter rule is the one you follow. A two-year wait does not make a sexual relationship ethical under NAADAC.",
+      "Stay inside your competence. Refer what you are not trained to treat.",
+      "Do not practice while impaired by alcohol or other drugs. That is an explicit Texas rule."
+    ],
+    "sources": [
+      {
+        "label": "NAADAC/NCC AP Code of Ethics",
+        "url": "https://www.naadac.org/code-of-ethics"
+      },
+      {
+        "label": "26 TAC §562.23",
+        "url": "https://www.law.cornell.edu/regulations/texas/26-Tex-Admin-Code-SS-562-23"
+      },
+      {
+        "label": "TAP 21, Professional and Ethical Responsibilities, pp. 151–159",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      }
+    ],
+    "body": "Domain IV is a quarter of the exam. Ethics items are stories. The best answer protects the client and stays inside the rules. Your two texts are the NAADAC/NCC AP Code of Ethics, effective June 1, 2025, and Texas Administrative Code §562.23. They overlap. They are not identical. When they differ, follow the stricter one.\n\n## Principles, in working language\n\nThe usual principle names are autonomy (the client's right to choose), beneficence (act for their good), nonmaleficence (do not harm), justice (fair access), fidelity (keep promises), and veracity (tell the truth). You rarely need the Latin. You need the behavior. Tricking a client into a goal they did not choose violates autonomy. Continuing a treatment that is hurting them violates nonmaleficence. Advertising a credential you do not hold violates veracity.\n\nInformed consent is the practical form of autonomy. Cover what the service is, the risks and limits, confidentiality and its exceptions, fees, your credentials, supervision if you are an intern, and the right to stop. Consent is a conversation, not only a signature, and it is revisited when the plan changes.\n\n## Boundaries\n\nA dual relationship is any second role with a client: business partner, lover, sponsor, social friend, lender. The power imbalance does not end on the last session. NAADAC's code says addiction professionals do not engage in sexual or romantic relationships with current or former clients, in person or online, and do not accept as a client someone with whom they have had a romantic, sexual, social, or family relationship. There is no five-year exception in that code. The five-year idea comes from other professions' codes. It is a common wrong answer when the question is about NAADAC.\n\nTexas §562.23(h)(7) is a licensure rule with its own wording. A licensee shall not engage in a sexual, personal, or business relationship with a client or a member of the client's immediate family, including any client receiving services from the licensee's employer, for at least two years after the client's services end. Read the pieces. It covers sexual, personal, and business ties. It covers immediate family. It covers other clients of the same employer, not only your own caseload. Two years is the legal floor in that sentence. It is not permission to start a romance on day 731. NAADAC's ban on sexual and romantic relationships has no end date. Follow NAADAC on sex and romance. Follow Texas at minimum on personal and business ties, and still get supervision before you even consider one.\n\nSelf-disclosure is ethical only when it serves the client, is brief, and does not ask them to care for you. Gifts, bartering, and social media contacts are boundary crossings. A small cultural gift can be different from a large personal one. When you are unsure, consult and document. Do not accept a friend request from a current client and call it outreach.\n\n## Competence, impairment, and conflicts\n\nScope has already come up. The ethics version is blunt. You do not treat a problem you are not trained to treat because the client likes you or because referral is inconvenient. You say what you can do, and you refer the rest. You do not abandon them in the gap.\n\nTexas forbids practicing chemical dependency counseling while impaired by, intoxicated by, or under the influence of chemicals, including alcohol. If you are impaired, you stop, you tell your supervisor, and you use the peer assistance route the rules describe. Covering for a coworker who is practicing drunk is not loyalty. The rule also tells licensees to report violations and to report suspected abuse, neglect, or exploitation by a licensee.\n\nA conflict of interest is any stake that competes with the client's interest: a bonus for keeping beds full, a business you own that you refer people to, a relationship with their spouse. You get out of the conflict. You do not manage it by promising yourself you will be fair.\n\n> **Exam trap.** The best answer to \"the client wants you to keep doing marriage counseling you were never trained to do\" is to continue the addiction work and refer the marriage work. It is not to keep going because they consented, and it is not to force an intervention to make them comply.\n\nBefore the quiz: Eighteen months after discharge, a former client asks you to dinner and to invest in their food truck. What does Texas cover here, and what does NAADAC add?\n"
+  },
+  {
+    "id": "26",
+    "order": 26,
+    "domain": "4",
+    "minutes": 18,
+    "title": "Confidentiality, Part 2, and HIPAA",
+    "summary": "When you can share substance use disorder information, and when a subpoena is not enough.",
+    "remember": [
+      "42 CFR Part 2 covers substance use disorder records from federally assisted programs. It is stricter than a hallway sense of privacy.",
+      "A valid consent names the patient, who may disclose, what, to whom, why, the right to revoke, an expiration, and a signature with a date.",
+      "One consent can now cover future treatment, payment, and health care operations. SUD counseling notes need their own consent.",
+      "A subpoena alone does not authorize disclosure for use against the patient. Proceedings still need consent or a qualifying court order.",
+      "You may report child abuse required by state law, and you may disclose in a true medical emergency. You still document it."
+    ],
+    "sources": [
+      {
+        "label": "42 CFR Part 2",
+        "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2"
+      },
+      {
+        "label": "HHS Part 2 fact sheet",
+        "url": "https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html"
+      },
+      {
+        "label": "26 TAC §562.23",
+        "url": "https://www.law.cornell.edu/regulations/texas/26-Tex-Admin-Code-SS-562-23"
+      }
+    ],
+    "body": "People come to substance use treatment because the law promises more privacy than a general clinic visit. Domain IV tests whether you will keep that promise, including when a lawyer, a spouse, or a probation officer sounds official. The federal rule is 42 CFR Part 2. HIPAA also applies to most programs. Part 2 is the extra layer for substance use disorder records. Texas §562.23 tells licensees to obey both.\n\n## Who is covered\n\nPart 2 applies to a program that holds itself out as providing substance use disorder diagnosis, treatment, or referral, and that is federally assisted. Federal assistance is defined broadly. It includes programs that take Medicare or Medicaid, programs that are tax exempt, and programs that receive other federal support. Do not talk yourself out of Part 2 because \"we are a small private program.\" If you are unsure, ask your compliance officer before you release anything. The safe assumption in a licensed treatment program is that the rule applies.\n\nThe protection covers the identity of a person as a patient, not only the clinical details. Saying \"yes, she is in our program\" to a caller is a disclosure. The usual response, without consent, is that you cannot confirm or deny.\n\n## Consent, including the 2024 changes\n\nA written consent, on paper or electronic, needs the patient's name, who may make the disclosure, a real description of the information, the recipient, the purpose, a statement of the right to revoke, an expiration or event, and a signature and date. \"At the request of the patient\" is a sufficient purpose when the patient is the one asking and does not want to say more. \"For treatment, payment, and health care operations\" is a sufficient purpose when the patient signs one consent for those future uses.\n\nThat single TPO consent is a change from the older rule, which pushed programs toward a separate consent for each disclosure. The 2024 final rule, which programs had to follow by February 16, 2026, allows the broader consent. A HIPAA covered entity or business associate that receives records under that TPO consent may redisclose them as HIPAA allows. That is not a free-for-all. Other recipients do not get the same freedom. Records still may not be used in civil, criminal, administrative, or legislative proceedings against the patient without the patient's consent or a court order that meets the rule.\n\nSUD counseling notes are the clinician's own analytic notes, kept separate from the rest of the record, similar in idea to psychotherapy notes. They need their own consent. That consent cannot be bundled with a general consent, and you cannot condition treatment on the patient signing it.\n\n## What you can share without consent\n\nLearn the exceptions you will actually face. Do not freelance new ones.\n\n- A medical emergency, limited to the personnel treating the emergency.\n- Reporting of child abuse and neglect when state law requires it. Part 2 does not block that report.\n- Crimes on the program premises, or threats against staff, within the narrow allowance of the rule. This is not permission to send the whole chart to the police because a patient used drugs last year.\n- Research, audit, and court orders that meet specific regulatory tests.\n- Internal communications inside the program, and qualified service organization agreements with vendors who need limited information to do a job for you, such as a lab or a billing service. A QSOA is a contract. It is not a handshake.\n\nA subpoena, a lawyer's letter, or an angry demand from a spouse is not a court order. You notify your supervisor and the program's legal channel. You do not fax the chart that afternoon to be helpful. Even a real court order has to meet Part 2's criteria before records are used against the patient. If you are the intern, you do not make this call alone.\n\nTexas adds that you inform clients of confidentiality rights in writing, that you secure records, that you do not tape or let someone observe without consent, and that you release only what is necessary. Minimum necessary is the habit. A release to an employer for \"all records\" is a conversation, not an automatic yes. Ask what the employer actually needs, and limit the consent if the client wants it limited.\n\nGroup counseling multiplies the duty. Each member's identity is protected. You cannot promise that members will keep the secret. You can tell them the rule and tell them you will act if they break it.\n\n> **Exam trap.** Verbal permission is not enough for a routine disclosure. The code and Part 2 want it in writing. The exception is a true emergency, and even then you document what you shared, with whom, and why.\n\nBefore the quiz: A probation officer calls and says, \"I know she is there. Just tell me if she showed up today.\" No release is in the chart. What do you say?\n"
+  },
+  {
+    "id": "27",
+    "order": 27,
+    "domain": "4",
+    "minutes": 18,
+    "title": "Texas LCDC rules for interns",
+    "summary": "Hours, supervision levels, titles, and the rules that apply while you are still an intern.",
+    "remember": [
+      "The rules moved from 25 TAC Chapter 140, Subchapter I, to 26 TAC Chapter 562 on January 31, 2025. The requirements came with them.",
+      "Intern registration needs 270 education hours and a 300-hour practicum, unless a qualifying bachelor's degree exempts those two pieces.",
+      "Licensure needs an associate degree or higher, 4,000 supervised hours, the exam, a case presentation, and two LCDC letters, unless a narrow graduate waiver applies.",
+      "Under 2,000 hours, the supervisor is on site. Every level gets one hour of face-to-face supervision a week, and the supervisor signs assessments, plans, and discharges.",
+      "You sign with the credential you actually hold. Intern is not LCDC."
+    ],
+    "sources": [
+      {
+        "label": "26 TAC Chapter 562",
+        "url": "https://www.law.cornell.edu/regulations/texas/title-26/part-1/chapter-562"
+      },
+      {
+        "label": "HHSC LCDC program",
+        "url": "https://www.hhs.texas.gov/business/licensing-credentialing-regulation/professional-licensing-certification-compliance/licensed-chemical-dependency-counselor-program"
+      },
+      {
+        "label": "Rule crosswalk",
+        "url": "https://www.sos.texas.gov/sites/default/files/rule-transfer/transfer-d5a6f8bd/transfers/202406368-1.pdf"
+      }
+    ],
+    "body": "The clinical exam is national. Your license is Texas. Domain IV items that sound like \"what must the counselor do\" are often general ethics. Items about hours, titles, and supervision are Texas rules. Older handbooks still cite 25 TAC §140.400 and the sections after it. Those rules transferred to 26 TAC Chapter 562 effective January 31, 2025. The crosswalk on the Secretary of State's site pairs the old numbers with the new ones. When a coworker quotes §140.422, look up §562.22. Do not assume the requirement vanished.\n\n## Registration and the license\n\nTo register as a counselor intern under §562.6 you must be at least 18, have a high school diploma or equivalent, complete 270 classroom hours of chemical dependency curricula, complete 300 hours of supervised practicum, pass the criminal-history standards, and sign an agreement to follow the ethical standards. A person with at least a baccalaureate degree in chemical dependency counseling, sociology, psychology, or another human-behavior major the department accepts is exempt from the 270 hours and the 300-hour practicum. That exemption is not an exemption from the supervised work hours later.\n\nOf the 270 hours, §562.7 says at least 135 must be specific to substance use disorders and their treatment. The other 135 may be specific or related, in areas such as psychology, counseling, ethics, or rehabilitation. Career-school hours have to follow the TAP 21 transdisciplinary foundations. The department wants the hours on an official transcript with a passing grade.\n\nThe practicum, §562.8, is done under one school, follows a written curriculum, and includes at least 20 hours in each KSA dimension. You observe services, and you provide services under direct observation. A qualified credentialed counselor provides the training.\n\nFull licensure under §562.9 requires the intern requirements, an associate degree or higher, 4,000 hours of approved supervised experience, a passing exam score, an acceptable written case presentation, two letters from LCDCs, access to an approved peer assistance program unless the department waives that, and the fee. The department may waive the 4,000 hours for a person with a master's or doctoral degree in social work or a counseling-related field who has 48 semester hours of graduate coursework. That waiver is narrower than the bachelor's exemption. Do not mix them up.\n\nSupervised hours must be earned while you are registered, at a registered clinical training institution or under a certified clinical supervisor, on the department's form, inside the KSA dimensions. Hours from an unregistered site do not count. It is your job to verify that the CTI or CCS is actually certified. Paid or volunteer work can count. A graduate intern is someone who has finished the 4,000 hours and is still inside the registration period while testing. Graduate status is not the LCDC license.\n\n## Supervision levels\n\n§562.22 is the section to know as an intern. The supervisor is responsible for your actions inside the training. If you have fewer than 2,000 hours, the supervisor must be on site while you provide services. At 2,000 hours or more, the supervisor may be on site or immediately available by phone.\n\nLevel I, the first 1,000 hours: supervisor on duty at the site, observes you at least every two weeks or every 80 hours, one hour of face-to-face individual or group supervision every week, and signs every clinical assessment, treatment plan, and discharge summary you write.\n\nLevel II, the second 1,000 hours: still on duty at the site, observation at least monthly or every 160 hours, the same weekly hour, the same sign-off.\n\nLevel III, the last 2,000 hours: available by phone, observation as the supervisor decides is needed, the same weekly hour, the same sign-off. Passing the exam early does not erase the hour requirement. You may be supervised at Level III standards after you pass, and you still need 4,000 hours unless a waiver applies.\n\nThe supervisor must provide an average of at least two hours of supervision-related activity per week per intern. The weekly face-to-face hour is the piece the level subsections name specifically. Document it. Undocumented supervision is supervision you cannot prove.\n\n## Titles and conduct\n\nSign documents with the credential you hold today. Counselor intern, or the designation your program uses for that status, is not \"LCDC.\" Claiming the license early is an ethics violation under §562.23, which also covers the discrimination ban, the impairment ban, honest billing, and the two-year relationship rule from the previous lesson. You report suspected abuse, neglect, exploitation, and rule violations to the department. You do not wait to see if someone else will.\n\nPeer assistance exists so an impaired professional can get help. Know how to reach it before you need it. The rule expects applicants to show they have access to an approved program.\n\n> **Exam trap.** The bachelor's degree exemption drops the 270 and the 300. It does not drop the 4,000 supervised hours. The master's waiver can drop the 4,000, and only for the degrees and graduate hours the rule names. Read which credential the stem actually gave the person.\n\nBefore the quiz: You have 1,200 supervised hours. Your CCS says they will \"be on the phone if you need anything\" while you run tonight's assessments alone at the site. Which part of that plan breaks §562.22?\n"
+  },
+  {
+    "id": "28",
+    "order": 28,
+    "domain": "4",
+    "minutes": 17,
+    "title": "Documentation, culture, grievances, and client rights",
+    "summary": "What the chart must contain, how culture changes the work, and how complaints are handled.",
+    "remember": [
+      "If it was not documented, you cannot show it happened. Document the same day, in factual language.",
+      "Do not keep a secret second chart in a desk. Amendments are added and dated. They do not erase the original.",
+      "Clients have a right to information, consent, dignity, a grievance process, and freedom from abuse.",
+      "Tell people how to file a grievance, and do not retaliate when they do.",
+      "Cultural competence is curiosity and adaptation across the whole service, not a poster in the lobby."
+    ],
+    "sources": [
+      {
+        "label": "TAP 21, Documentation, pp. 141–150",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TAP 21, Professional and Ethical Responsibilities, pp. 151–159",
+        "url": "https://library.samhsa.gov/sites/default/files/sma12-4171.pdf"
+      },
+      {
+        "label": "TIP 59",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK248428/"
+      },
+      {
+        "label": "26 TAC §562.23",
+        "url": "https://www.law.cornell.edu/regulations/texas/26-Tex-Admin-Code-SS-562-23"
+      }
+    ],
+    "body": "The last domain skills are the ones that keep clients safe when nobody is watching the session: the chart, the grievance path, and the habit of not treating your own culture as the default. TAP 21 gives documentation its own practice dimension. Texas makes accurate records an ethical duty.\n\n## What to write, and how\n\nDocument assessments, consents, releases, the treatment plan and its updates, each significant contact, missed appointments and the outreach you did, drug-test results and what you did with them, crises, referrals, supervision, and the discharge summary. A note that says \"talked about feelings, client OK\" protects no one. A useful note says what the person reported, what you observed, what you did, and what the next step is. SOAP (subjective, objective, assessment, plan) and DAP (data, assessment, plan) are formats. The format matters less than the content and the timing.\n\nWrite promptly. Late notes drift toward fiction. Write so the client could read the note: factual, free of insults, free of jokes. Quote their words when the words matter. Separate what you saw from what you concluded. \"Smell of alcohol, unsteady gait, BAC 0.08\" is observation. \"Noncompliant and manipulative\" is a conclusion wearing a mood.\n\nDo not alter a record to look better after a complaint. If something was wrong, add a dated amendment and leave the original readable. Do not keep a private file in your desk \"so the real chart stays positive.\" The candidate-guide stories treat a locked secret note as an ethics failure, even when the counselor's motive was rapport. The official record is the record. Store it as the program requires: locked, access limited to people who need it, retained for the period the law and the agency set. Intern sign-off rules from the last lesson still apply. Your note is not complete until the required supervisor signature is there.\n\nBilling notes must match services you actually provided. Texas specifically forbids bills for services that were not provided or that were not clinically needed, with a narrow exception for a missed appointment the client was warned would be charged.\n\n## Rights and grievances\n\nClients have the right to be treated with dignity, to informed consent, to confidentiality as the law allows, to know your credentials and supervision status, to refuse a particular technique, to be told the rules and the costs, and to file a grievance without retaliation. Programs should give this in writing at orientation, along with how to complain inside the agency and how to reach HHSC. Orientation is a core function. Skipping it because the person \"seemed to understand\" leaves you exposed and leaves them without a map.\n\nIf a client complains, you do not argue them out of it, hide the form, or punish them in group. You help them use the process, you tell your supervisor, and you document the facts. A grievance about you is not automatic proof you failed, and it is not something you get to bury. Client rights also include freedom from physical, emotional, and sexual abuse. Any sexual relationship with a current client is abuse of the role, full stop.\n\n## Culture\n\nTIP 59 and TAP 21's professional-readiness foundation ask for multicultural practice in every task, not in a single in-service. Culture includes ethnicity, language, faith, region, class, disability, gender, and sexual orientation. It shapes how people describe distress, whether family should be in the room, what eye contact means, and whether a mutual-help group in a church feels like home or like a threat.\n\nAsk. Do not guess from a name. Use a qualified interpreter rather than a child or a relative when the content is clinical. Watch your own reactions. A strong positive or negative feeling about a group is a supervision topic, not a treatment plan. Equity means people can actually reach the service: transportation, hours, language, and cost. Texas forbids discrimination based on gender, race, religion, age, national origin, disability, sexual orientation, or economic condition. Offering the same pamphlet to everyone is not the same as offering the same chance to benefit.\n\nAdvocacy, when the client wants it, can mean helping them challenge a rule that blocks care. It is not taking over their life or fighting their family in the waiting room.\n\n> **Exam trap.** The counselor who documents a crisis and stores it only in a desk drawer, outside the chart, has not protected the client or the program. Privacy is a locked record with controlled access. It is not a secret file.\n\nBefore the quiz: A client misses an individual session after a relapse you heard about from group. What belongs in the note, and what phrase would you refuse to write?\n"
+  }
+]

@@ -1,0 +1,8 @@
+.DS_Store
+*.pdf
+__pycache__/
+*.pyc
+node_modules/
+.playwright-cli/
+playwright-report/
+test-results/

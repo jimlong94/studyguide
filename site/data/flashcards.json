@@ -1,0 +1,723 @@
+[
+  {
+    "id": "c001",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Mesolimbic reward path",
+    "back": "Ventral tegmental area to the nucleus accumbens, with links to the prefrontal cortex. Many drugs amplify dopamine signaling here."
+  },
+  {
+    "id": "c002",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Tolerance",
+    "back": "The same dose does less, or more is needed for the same effect. It is one sign, not a diagnosis by itself."
+  },
+  {
+    "id": "c003",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Withdrawal",
+    "back": "The rebound when a drug the body has adapted to is reduced or stopped."
+  },
+  {
+    "id": "c004",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Craving",
+    "back": "Strong wanting. It can be driven by withdrawal or by cues, and it can outlast detox."
+  },
+  {
+    "id": "c005",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Kindling",
+    "back": "Repeated alcohol withdrawals that become more severe, including higher seizure risk."
+  },
+  {
+    "id": "c006",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Disease model",
+    "back": "Addiction is a chronic, treatable condition of reward, stress, and control circuits. Recovery actions still matter."
+  },
+  {
+    "id": "c007",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Moral model",
+    "back": "The view that addiction is mainly a character failure. It is not the disease model."
+  },
+  {
+    "id": "c008",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Biopsychosocial model",
+    "back": "Body, mind, and context all belong in the explanation and in the plan."
+  },
+  {
+    "id": "c009",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Cross-tolerance",
+    "back": "Shared adaptation inside a class. Alcohol and benzodiazepines have it. Alcohol and opioids do not."
+  },
+  {
+    "id": "c010",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Potentiation",
+    "back": "A combination that is more dangerous than either drug alone, such as alcohol plus a benzodiazepine."
+  },
+  {
+    "id": "c011",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Heritability of alcohol use disorder",
+    "back": "Often taught as roughly 40 to 60 percent. Risk is not destiny."
+  },
+  {
+    "id": "c012",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Protective factors",
+    "back": "Stable adults, school or work connection, coping skills, clear family rules, later first use."
+  },
+  {
+    "id": "c013",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "Blackout",
+    "back": "Amnesia for events during intoxication. The person may have been awake. It is not the same as passing out."
+  },
+  {
+    "id": "c014",
+    "deck": "Brain and models",
+    "domain": "1",
+    "front": "En bloc vs fragmentary",
+    "back": "En bloc: the memory was not stored. Fragmentary: pieces can return with cues."
+  },
+  {
+    "id": "c015",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Agonist",
+    "back": "Turns a receptor on. Full opioid agonists include heroin and methadone."
+  },
+  {
+    "id": "c016",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Antagonist",
+    "back": "Blocks the receptor. Naloxone and naltrexone are opioid antagonists."
+  },
+  {
+    "id": "c017",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Partial agonist",
+    "back": "Activates a receptor with a ceiling. Buprenorphine is the example."
+  },
+  {
+    "id": "c018",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Half-life",
+    "back": "Time to eliminate half a dose. Short half-life often means earlier, sharper withdrawal."
+  },
+  {
+    "id": "c019",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Schedule I",
+    "back": "High misuse potential and no accepted medical use. Clean examples: heroin and LSD."
+  },
+  {
+    "id": "c020",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Schedule II",
+    "back": "Accepted medical use and high misuse potential. Examples: fentanyl, oxycodone, cocaine, methamphetamine."
+  },
+  {
+    "id": "c021",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Alcohol mechanism",
+    "back": "Increases GABA activity and dampens glutamate. Withdrawal is a glutamate rebound."
+  },
+  {
+    "id": "c022",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Alcohol withdrawal clock",
+    "back": "Tremor about 6–12 hours. Seizures often 12–48 hours. Delirium tremens often 48–72 hours."
+  },
+  {
+    "id": "c023",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Delirium tremens",
+    "back": "Confusion plus severe autonomic signs in late alcohol withdrawal. Can be fatal."
+  },
+  {
+    "id": "c024",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Wernicke encephalopathy",
+    "back": "Thiamine emergency: confusion, eye-movement problems, unsteady gait."
+  },
+  {
+    "id": "c025",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "CIWA-Ar",
+    "back": "Scale of alcohol withdrawal severity right now. Not a diagnosis."
+  },
+  {
+    "id": "c026",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Opioid overdose triad",
+    "back": "Slow or stopped breathing, pinpoint pupils, unresponsiveness. Act on the breathing."
+  },
+  {
+    "id": "c027",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Naloxone",
+    "back": "Opioid reversal. It wears off. Fentanyl may need repeat doses. Stay and get emergency care."
+  },
+  {
+    "id": "c028",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Opioid withdrawal",
+    "back": "Flu-like misery. Rarely fatal in a healthy adult. Pregnancy and severe illness are exceptions."
+  },
+  {
+    "id": "c029",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "COWS",
+    "back": "Clinical Opiate Withdrawal Scale. Today's severity, not a DSM diagnosis."
+  },
+  {
+    "id": "c030",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Methadone",
+    "back": "Full agonist, long half-life, usually through an opioid treatment program. Accumulates."
+  },
+  {
+    "id": "c031",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Buprenorphine",
+    "back": "Partial agonist. Can precipitate withdrawal if a full agonist is still on board."
+  },
+  {
+    "id": "c032",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Naltrexone",
+    "back": "Antagonist for opioid relapse prevention and for alcohol. Person must be opioid-free first. Not the overdose drug."
+  },
+  {
+    "id": "c033",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Precipitated withdrawal",
+    "back": "Antagonist or buprenorphine displaces a full agonist and withdrawal hits suddenly."
+  },
+  {
+    "id": "c034",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Stimulant crash",
+    "back": "Exhaustion, sleep, hunger, low mood, craving. Watch for suicide. Not a sedative seizure syndrome."
+  },
+  {
+    "id": "c035",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Formication",
+    "back": "Feeling of insects on the skin during heavy stimulant use."
+  },
+  {
+    "id": "c036",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "PCP picture",
+    "back": "Nystagmus, high blood pressure, reduced pain, dangerous agitation. Not a quiet 'talk down' like many LSD trips."
+  },
+  {
+    "id": "c037",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Sudden sniffing death",
+    "back": "Fatal heart rhythm from inhalants, sometimes on early use, especially with exertion or a startle."
+  },
+  {
+    "id": "c038",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Cannabis withdrawal",
+    "back": "Irritability, anxiety, sleep trouble, low appetite. Uncomfortable, not delirium tremens."
+  },
+  {
+    "id": "c039",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Cocaethylene",
+    "back": "Formed when cocaine and alcohol are used together. Lasts longer and stresses the heart."
+  },
+  {
+    "id": "c040",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Disulfiram",
+    "back": "Makes drinking very sick. Liver caution. A prescriber's decision."
+  },
+  {
+    "id": "c041",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Acamprosate",
+    "back": "Alcohol medicine cleared by the kidneys, used to support abstinence."
+  },
+  {
+    "id": "c042",
+    "deck": "Drug classes",
+    "domain": "1",
+    "front": "Nicotine withdrawal",
+    "back": "Irritability, poor concentration, increased appetite, craving. Worth treating."
+  },
+  {
+    "id": "c043",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "OARS",
+    "back": "Open questions, affirmations, reflections, summaries."
+  },
+  {
+    "id": "c044",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "MI spirit",
+    "back": "Partnership, acceptance, compassion, evocation."
+  },
+  {
+    "id": "c045",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Righting reflex",
+    "back": "The urge to correct. It often produces more sustain talk."
+  },
+  {
+    "id": "c046",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Change talk",
+    "back": "The client's own language toward change. DARN CAT: desire, ability, reasons, need, commitment, activation, taking steps."
+  },
+  {
+    "id": "c047",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Sustain talk",
+    "back": "Language that argues for keeping things the same."
+  },
+  {
+    "id": "c048",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Precontemplation",
+    "back": "The person does not see a problem worth changing. Showing up can still be coercion."
+  },
+  {
+    "id": "c049",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Contemplation",
+    "back": "Sees reasons on both sides and may stay here a long time."
+  },
+  {
+    "id": "c050",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Preparation",
+    "back": "Intends to act soon and may have taken small steps."
+  },
+  {
+    "id": "c051",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "CAGE",
+    "back": "Cut down, Annoyed, Guilty, Eye-opener. Two or more yes answers mean look closer, not a diagnosis."
+  },
+  {
+    "id": "c052",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "AUDIT",
+    "back": "WHO alcohol screen of amount, frequency, and harm. Zones suggest education, brief intervention, or referral."
+  },
+  {
+    "id": "c053",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "DAST",
+    "back": "Screen for problems with drugs other than alcohol."
+  },
+  {
+    "id": "c054",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "ASI",
+    "back": "Seven life areas: medical, employment, alcohol, drugs, legal, family/social, psychiatric. Not ASAM."
+  },
+  {
+    "id": "c055",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "SASSI",
+    "back": "Proprietary screen with subtle items. A probability statement, not a diagnosis."
+  },
+  {
+    "id": "c056",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "SBIRT",
+    "back": "Screening, brief intervention, and referral to treatment."
+  },
+  {
+    "id": "c057",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "ACE score",
+    "back": "Count of adverse childhood experience categories. A clue, not a diagnosis or a level of care."
+  },
+  {
+    "id": "c058",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "DSM severity",
+    "back": "Mild 2–3 symptoms, moderate 4–5, severe 6 or more, in 12 months."
+  },
+  {
+    "id": "c059",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Early remission",
+    "back": "At least 3 months and under 12 without symptoms, except craving may remain."
+  },
+  {
+    "id": "c060",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Sustained remission",
+    "back": "12 months or more. Craving may still occur."
+  },
+  {
+    "id": "c061",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Urine screen vs confirmation",
+    "back": "A screen is a maybe. GC/MS or LC/MS confirms before high-stakes decisions."
+  },
+  {
+    "id": "c062",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Cannabis urine window",
+    "back": "A day or a few after one use. Weeks in a daily heavy user. Not proof of use today."
+  },
+  {
+    "id": "c063",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Breath alcohol",
+    "back": "Alcohol in the body now. A later zero does not erase an earlier drink."
+  },
+  {
+    "id": "c064",
+    "deck": "Assessment",
+    "domain": "2",
+    "front": "Dilute urine",
+    "back": "Very low creatinine and specific gravity. Temperature and pH also check the sample."
+  },
+  {
+    "id": "c065",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "ASAM dimension 1",
+    "back": "Acute intoxication and withdrawal potential."
+  },
+  {
+    "id": "c066",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "ASAM dimension 4",
+    "back": "Readiness to change."
+  },
+  {
+    "id": "c067",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "ASAM dimension 6",
+    "back": "Recovery environment: housing, using partners, legal pressure, supports."
+  },
+  {
+    "id": "c068",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Level 1",
+    "back": "Outpatient, usually under 9 hours a week."
+  },
+  {
+    "id": "c069",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Level 2.1",
+    "back": "Intensive outpatient."
+  },
+  {
+    "id": "c070",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Level 2.5",
+    "back": "Partial hospitalization: daytime treatment, sleep at home."
+  },
+  {
+    "id": "c071",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Level 3.5",
+    "back": "Clinically managed high-intensity residential."
+  },
+  {
+    "id": "c072",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Level 4",
+    "back": "Medically managed intensive inpatient. Hospital level."
+  },
+  {
+    "id": "c073",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Measurable objective",
+    "back": "A behavior you can see, with a time frame. Not 'feel better.'"
+  },
+  {
+    "id": "c074",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Abstinence violation effect",
+    "back": "'I slipped, so it is all ruined.' Shrink it. Plan the next day."
+  },
+  {
+    "id": "c075",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Lapse vs relapse",
+    "back": "A lapse is a slip. A relapse is a return to the old pattern."
+  },
+  {
+    "id": "c076",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "HALT",
+    "back": "Hungry, angry, lonely, tired. A check, not a whole plan."
+  },
+  {
+    "id": "c077",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Universality",
+    "back": "A group factor: I am not the only one."
+  },
+  {
+    "id": "c078",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Blocking",
+    "back": "Stopping a harmful group interaction without humiliating the person."
+  },
+  {
+    "id": "c079",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Referral is finished when",
+    "back": "You explained why, named a real place, got consent, and followed up."
+  },
+  {
+    "id": "c080",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Trauma-informed set",
+    "back": "Safety, trustworthiness, choice, collaboration, empowerment."
+  },
+  {
+    "id": "c081",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Project MATCH",
+    "back": "CBT, motivational enhancement, and twelve-step facilitation came out similar overall. No single winner."
+  },
+  {
+    "id": "c082",
+    "deck": "Placement and treatment",
+    "domain": "3",
+    "front": "Twelve-step facilitation",
+    "back": "Counseling that helps someone use a 12-step fellowship. You are not their sponsor."
+  },
+  {
+    "id": "c083",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "NAADAC and romance",
+    "back": "No sexual or romantic relationship with a current or former client. No five-year exception in the NAADAC code."
+  },
+  {
+    "id": "c084",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Texas two-year rule",
+    "back": "No sexual, personal, or business relationship with a client or their immediate family, or other clients of your employer, for at least two years after services end."
+  },
+  {
+    "id": "c085",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Stricter rule wins",
+    "back": "NAADAC's ban on sex and romance does not expire. Texas's two years is the legal floor for personal and business ties, not permission to date."
+  },
+  {
+    "id": "c086",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Veracity",
+    "back": "Do not claim a license you do not hold. Intern is not LCDC."
+  },
+  {
+    "id": "c087",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Part 2 identity rule",
+    "back": "Do not confirm or deny that a person is a patient unless a valid consent or a real exception applies."
+  },
+  {
+    "id": "c088",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Consent elements",
+    "back": "Name, who discloses, what, to whom, why, right to revoke, expiration, signature and date."
+  },
+  {
+    "id": "c089",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Subpoena",
+    "back": "Not a Part 2 court order. Do not fax the chart. Call your supervisor and the legal channel."
+  },
+  {
+    "id": "c090",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Child abuse",
+    "back": "Part 2 does not block a report required by state law."
+  },
+  {
+    "id": "c091",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "SUD counseling notes",
+    "back": "Separate analytic notes need their own consent. Do not condition treatment on that signature."
+  },
+  {
+    "id": "c092",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "QSOA",
+    "back": "A contract with a vendor who needs limited information to serve the program."
+  },
+  {
+    "id": "c093",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "270 and 300",
+    "back": "Intern education hours and practicum hours, unless a qualifying bachelor's degree exempts those two pieces."
+  },
+  {
+    "id": "c094",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "4,000 hours",
+    "back": "Supervised experience for licensure, unless the narrow graduate waiver applies."
+  },
+  {
+    "id": "c095",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "On-site supervision",
+    "back": "Required while the intern has fewer than 2,000 hours."
+  },
+  {
+    "id": "c096",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Weekly supervision",
+    "back": "At least one face-to-face hour a week, inside an average of two hours of supervision-related activity."
+  },
+  {
+    "id": "c097",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "What supervisors sign",
+    "back": "Assessments, treatment plans, and discharge summaries."
+  },
+  {
+    "id": "c098",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Rule move",
+    "back": "25 TAC Chapter 140 Subchapter I moved to 26 TAC Chapter 562 on January 31, 2025."
+  },
+  {
+    "id": "c099",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Exam shape",
+    "back": "150 items, 3 hours, 125 scored, pass at scaled 500. Do not average domain percents."
+  },
+  {
+    "id": "c100",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Texas exam cap",
+    "back": "Four attempts, all within five years of registration."
+  },
+  {
+    "id": "c101",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "LCDC scope",
+    "back": "May diagnose substance use disorders. May not treat a mental health disorder or do family counseling when substance use is not part of the problem."
+  },
+  {
+    "id": "c102",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Secret desk file",
+    "back": "Not privacy. The official chart is the record. Amend it. Do not hide a second one."
+  },
+  {
+    "id": "c103",
+    "deck": "Ethics and Texas rules",
+    "domain": "4",
+    "front": "Minimum necessary",
+    "back": "Release only what the consent and the purpose actually need."
+  }
+]
